@@ -1,0 +1,34 @@
+title: "CIS 7000: Designing Multi-agent Systems"
+description: "Graduate seminar on the design of multi-agent LLM systems, drawing on organizational theory"
+baseurl: "/CIS7000_MAS"
+url: ""
+
+# Theme
+theme: minima
+
+# Build settings
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+# Navigation
+header_pages:
+  - index.md
+  - schedule.md
+  - topics.md
+  - assignments.md
+  - resources.md
+  - project.md
+
+# Site settings
+author:
+  name: "Lyle Ungar"
+  email: "ungar@cis.upenn.edu"
+
+# Exclude from build
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
