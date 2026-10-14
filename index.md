@@ -5,7 +5,7 @@ title: Home
 
 <div class="course-header">
   <h1>CIS 7000: Designing Multi-agent Systems</h1>
-  <p class="subtitle">Spring 2027 | University of Pennsylvania</p>
+  <p class="subtitle">Spring 2027 | University of Pennsylvania | <strong>PRELIMINARY</strong></p>
   <p class="instructor">Instructor: Professor Lyle Ungar</p>
 </div>
 
