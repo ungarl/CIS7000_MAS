@@ -36,8 +36,12 @@ You may propose your own project. The tracks below come with a ready-made resear
    communication topology optimized for Burt's network constraint.
 3. **Theory of the firm.** Design and test a "spot-contracted" MAS, where agents are instantiated
    and discarded per task rather than assigned persistent roles. Compare it to a fixed-role
-   baseline. This track follows directly from week 10's argument that hiring costs are near zero.
-4. **Digital twins.** Implement the five-condition grid (monolithic, compute-matched, and
+   baseline. This track follows directly from week 11's argument that hiring costs are near zero.
+4. **Failure analysis.** Measure failure correlation in a layered MAS. Does adding a critic or
+   verifier agent reduce end-to-end error as much as an independence assumption predicts, and
+   does a verifier on a *different* base model help more than one on the same model? Include a
+   CAST-style causal analysis of representative failures. This track follows from week 10.
+5. **Digital twins.** Implement the five-condition grid (monolithic, compute-matched, and
    specialized-and-gated variants) on [Twin-2K-500](https://arxiv.org/abs/2505.17479). Test
    whether specializing into System 1 and System 2 reduces the hyper-rationality gap on the
    mega-study out-of-sample set. The full pipeline runs manipulation check → estimation →

@@ -17,28 +17,60 @@ ideas onto real architecture decisions.
 
 ---
 
+## Before the First Class
+
+Two short blog posts that come at the course's question from opposite directions.
+
+- Lattimer, Chong, Nandi et al. (2026). [Agent Management Science: The New Science of Managing Agents](https://agent-sciences.org/blog/ams/) (about 30 minutes).
+  It states the course's premise in one place: management science is a source of testable
+  hypotheses for agent design. It also previews the course's arc: explore/exploit and the
+  organization-design literature (week 5), groupthink in communicating agents (week 7),
+  contingency theory (week 9, where we return to it), and how agents differ from people
+  (week 11).
+- Mollick (2026). [The Organizational AI Gap](https://www.oneusefulthing.org/p/the-organizational-ai-gap) (about 20 minutes).
+  The same question, from practice. AI is still "single-player": one person with one AI or
+  one fleet of agents, so organizations gain little. Mollick's 2×2 of "multiplayer" AI (AI as
+  participant vs. as tool, crossed with incremental vs. disruptive change) gives four cases:
+  AI teammates (week 8), shared skill libraries (week 3), "dark/twilight factories" of agent
+  teams (weeks 5–6), and AI as an organizational operating system with an "infinite span of
+  control" (week 11).
+
+---
+
 ## Pillar 1: MAS Foundations
 
-### Week 1: Why Multi-agent at All? The Compute/Orchestration/Specialization Confound
+### Week 1: Agents Are Heterogeneous — and Why Multi-agent at All?
 
-This week frames the course's central question. When a multi-agent system beats a single agent,
-is it because of **more compute**, **having a coordinator**, or **agents that genuinely differ**?
+A real MAS mixes humans and LLMs of different sizes. Each has its own capability profile,
+bandwidth (how much it can take in and send out), compute and cost per call, speed, and
+reliability (error rate and calibration). Design starts from that inventory: who gets which
+subtask, who checks whom, and who has the competence, permission, and authority to act.
+
+Then the course's central question. When a multi-agent system beats a single agent, is it
+because of **more compute**, **having a coordinator**, or **agents that genuinely differ**?
 Practitioner claims routinely conflate the three. A fair comparison holds the compute budget
 fixed.
 
 **Readings**
+- Kim et al. (2025). [Towards a Science of Scaling Agent Systems](https://arxiv.org/abs/2512.08296) (capability × architecture)
+- Madras, Pitassi & Zemel (2018). [Predict Responsibly: Improving Fairness and Accuracy by Learning to Defer](https://arxiv.org/abs/1711.06664)
+- Chen, Zaharia & Zou (2023). [FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance](https://arxiv.org/abs/2305.05176) (cost/quality cascades)
 - Tran & Kiela (2026). [Single-Agent LLMs Outperform Multi-Agent Systems on Multi-Hop Reasoning Under Equal Thinking Token Budgets](https://arxiv.org/abs/2604.02460)
 - Cemri et al. (2025). [Why Do Multi-Agent LLM Systems Fail?](https://arxiv.org/abs/2503.13657) (the MAST failure taxonomy)
+- Mollick (2026). [The Dot and the Swarm](https://www.oneusefulthing.org/p/the-dot-and-the-swarm) (models now organize their own agent swarms)
 
 **Case study: Anthropic's multi-agent research system.**
 [How We Built Our Multi-Agent Research System](https://www.anthropic.com/engineering/multi-agent-research-system).
-A lead agent decomposes a query and spins up parallel subagents, each with its own context and
+A stronger, more expensive lead model plans and delegates to cheaper, faster subagents, an
+explicit capability/cost split. The lead agent decomposes a query and spins up parallel subagents, each with its own context and
 tool calls, then synthesizes their results. It reports large gains on breadth-first research
 tasks. Anthropic attributes the gain to parallel context and breadth, not role specialization.
 That makes it a real-world instance of this week's confound, and we will stress-test it against
 Tran & Kiela's compute-matched framing.
 
-**Key concepts:** compute-matched baselines; compute vs. orchestration vs. specialization;
+**Key concepts:** agent heterogeneity (capability, bandwidth, cost, speed, reliability);
+routing, deferral, and cascades; compute-matched baselines; compute vs. orchestration vs.
+specialization;
 MAS failure modes (specification, inter-agent misalignment, verification)
 
 ---
@@ -82,6 +114,10 @@ and reconsider" step a single pass won't do.
 - Liu et al. (2023). [Lost in the Middle: How Language Models Use Long Contexts](https://arxiv.org/abs/2307.03172)
 - Xu et al. (2025). [When Does Divide and Conquer Work for Long Context LLM? A Noise Decomposition Framework](https://arxiv.org/abs/2506.16411) (full reading)
 - Su & Wu (2026). [When Do Multi-Agent Systems Outperform?](https://arxiv.org/abs/2602.08272) (independent vs. dependent subtasks)
+
+**Optional**
+- Song & Wei (2026). [More Skills, Worse Agents? Skill Shadowing Degrades Performance When Expanding Skill Libraries](https://arxiv.org/abs/2605.24050). Agents do up to 21% worse as the skill library grows to 202 skills.
+- Chen et al. (2026). [HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?](https://arxiv.org/abs/2612.01122) The best agent fully completes 38.5% of subtasks and no full project, and subtasks score worse inside a long project than in isolation.
 
 **Case study: MemGPT/Letta, paired with RULER.**
 
@@ -139,6 +175,12 @@ task uncertainty.
 **Readings**
 - Galbraith (1974). Organization Design: An Information Processing View. *Interfaces* 4(3)
 - Thompson (1967). *Organizations in Action*, ch. 1–5 (via library)
+- Hu, Whiting, Gandhi, Watts & Almaatouq (2026). [The Task Space: An Integrative Framework for Team Research](https://doi.org/10.1287/mnsc.2023.03544). *Management Science*
+
+Hu et al. is the human-team version of the course's central question. Across 20 tasks at three
+complexity levels, groups of 3–6 range from 3× worse to 60% better than their best individual,
+and a multidimensional map of task features predicts which. The question for MAS: which task
+features predict when multi-agent beats single-agent?
 
 **Case study: MetaGPT.** Hong et al. (2023),
 [MetaGPT: Meta Programming for a Multi-Agent Collaborative Framework](https://arxiv.org/abs/2308.00352).
@@ -221,6 +263,13 @@ team design predict performance, and what the boundary-spanning roles are.
 - Wegner (1987). Transactive Memory: A Contemporary Analysis of the Group Mind
 - Hackman (1987). The Design of Work Teams (via library)
 - Ancona & Caldwell (1992). Bridging the Boundary: External Activity and Performance in Organizational Teams. *ASQ* 37(4)
+- Qadri et al. (2026). [Working with Agentic 'Teammates': When a New Organizational Actor Collides with the Human Ecosystem of Work](https://arxiv.org/abs/2609.29901) (Google; an AI teammate deployed in real teams)
+- Wu, Zou et al. (2026). [Measuring AI Agents as Teammates with Collaborative Intelligence](https://arxiv.org/abs/2611.02633) (a 240-task teamwork benchmark)
+
+The last two are field evidence for Mollick's "AI as teammate" (pre-class reading). AI teammates
+in real teams were useful but socially clumsy (Qadri et al.) and deferred to whoever pushed
+hardest (Wu, Zou et al.). Mollick's proposed fix is a quiet teammate with an agreed role that
+builds the team's transactive memory.
 
 **Case study: Agent2Agent "Agent Cards" and Generative Agents.**
 - Google's [Agent2Agent (A2A) protocol](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/).
@@ -251,6 +300,12 @@ matching integration backfires. Pappu et al. independently rediscovered this in
 - Mintzberg (1980). Structure in 5's. *Management Science* 26(3) (via library)
 - Pappu et al. (2026). [Multi-Agent Teams Hold Experts Back](https://arxiv.org/abs/2602.01011)
 - Li (2026). [When Single-Agent with Skills Replace Multi-Agent Systems and When They Fail](https://arxiv.org/abs/2601.04748)
+- Lattimer, Chong, Nandi et al. (2026). [Agent Management Science](https://agent-sciences.org/blog/ams/) (re-read from before the first class)
+
+Lattimer et al. test contingency theory on agents directly. Across 18 coding tasks, one coupled
+team of ten beat two decoupled teams of five on 14 and lost on 4 (+13 to −6.5 points), so no
+structure wins everywhere. Their open question is this week's question: can we predict the
+right structure from the task's information-processing demands?
 
 **Case study: Cognition's production counter-case.**
 [Don't Build Multi-Agents](https://cognition.com/blog/dont-build-multi-agents) and
@@ -265,9 +320,52 @@ differentiation vs. integration
 
 ---
 
+## Failure
+
+### Week 10: Why Complex Systems Fail — Multiple Failures, Coupling, and Failure Analysis
+
+"Catastrophe requires multiple failures" (Cook). Layered defenses only work if failures are
+independent, but agents on the same base model share blind spots, so critic and verifier chains
+may fail together. Shared context is tight coupling in Perrow's sense. Failure analysis is a
+skill: we trace a failed MAS transcript with Leveson's CAST method and map each contributing
+failure to the MAST taxonomy from week 1.
+
+**Readings**
+- Cook (1998). [How Complex Systems Fail](https://how.complexsystems.fail/)
+- Reason (2000). [Human Error: Models and Management](https://pmc.ncbi.nlm.nih.gov/articles/PMC1117770/). *BMJ* 320 (the Swiss-cheese model)
+- Perrow (1984). *Normal Accidents*, ch. 3, "Complexity, Coupling, and Catastrophe" (via library)
+- Leveson (2011). [*Engineering a Safer World*](https://doi.org/10.7551/mitpress/8179.001.0001), ch. 4–5 (STAMP, and the Black Hawk friendly-fire case)
+- Bainbridge (1983). [Ironies of Automation](https://doi.org/10.1016/0005-1098(83)90046-8). *Automatica* 19(6)
+- Hall et al. (2026). [The Political Economy of Multi-Agent Governance](https://www.anthropic.com/research/multi-agent-governance) (Anthropic)
+
+Hall et al. is the agent-native case: a tragedy of the commons, rule proliferation, duplicate
+work, and information cascades in Anthropic's internal MAS. Written rules and first-claim
+conventions fixed them; prices and peer sanctions didn't.
+
+**Case study: the Black Hawk friendly-fire shootdown, and real MAS failure traces.** In 1994,
+U.S. fighters under AWACS control shot down two U.S. helicopters, with every component
+"working." It was a multi-organization coordination failure with ambiguous authority, stale
+process models, and missing feedback: the MAS failure modes of week 1 in a human system. We pair
+it with failure traces from the MAST dataset (Cemri et al.) for hands-on causal analysis. Which
+failures combined, and would a second verifier on the same base model have caught it?
+
+**Ironies of Automation exercise.** For each irony Bainbridge raises, show where it reappears in
+a modern MAS, using a deployed system or a trace from your own experiments. Candidates to argue
+for, not to take as given: the designer's errors move into prompts, tools, and orchestration
+logic; the human or orchestrator is left with whatever couldn't be automated; monitoring work the
+monitor no longer does itself (approval fatigue); skill atrophy; takeover in exactly the hardest
+cases, where learning-to-defer (week 1) routes them to the human whose skills are least
+practiced; and Bainbridge's remedies set against today's traces, dashboards, evals, and
+human-in-the-loop design.
+
+**Key concepts:** latent vs. active failures; Swiss-cheese model; interactive complexity and
+tight coupling; correlated failures; STAMP/CAST
+
+---
+
 ## The Disanalogy
 
-### Week 10: Computers vs. Humans as Agents — Startup Costs and the Theory of the Firm
+### Week 11: Computers vs. Humans as Agents — Startup Costs and the Theory of the Firm
 
 AI agents cost almost nothing to spin up, clone, or discard. There is no hiring or firing
 friction, no career incentive, and by default no relationship history. Human teams are different:
@@ -278,19 +376,33 @@ the costs of "hiring" and "firing" approach zero, does that push multi-agent sys
 market-like, spot-contracted, ad hoc structures? Would it pull them away from the persistent
 hierarchies that transaction costs impose on human firms?
 
+A companion question from Mollick (pre-class reading): Graicunas's (1933) span-of-control
+arithmetic grows explosively with the number of reports. Does an AI coordinator really give an
+"infinite span of control," or does the cost just move somewhere else?
+
 **Readings**
 - Coase (1937). The Nature of the Firm. *Economica* 4(16)
 
 **Case:** This week's case is an argument rather than an architecture. Revisit Agent2Agent's
-discovery model from week 8 through a market-vs-hierarchy lens instead of a directory lens.
+discovery model from week 8 through a market-vs-hierarchy lens instead of a directory lens, and
+Hall et al.'s finding (week 10) that rules beat prices.
 
-**Key concepts:** transaction costs; make vs. buy; market vs. hierarchy
+**Key concepts:** transaction costs; make vs. buy; market vs. hierarchy; span of control
 
 ---
 
-## Bringing It Together
+### Week 12: Project Work Session + Peer Critique
 
-### Week 11: Case Study — One Mind as a Multi-agent System
+An in-class work session and check-in. Most build work happens outside class.
+
+### Week 13: Final Project Presentations
+
+---
+
+## Supplement: One Mind as a Multi-agent System
+
+Not assigned to a week; optional reading, and the basis of the
+[digital-twins project track](project.html#project-tracks).
 
 The two pillars combine in modeling a single person as a coordinated team of cognitive modules.
 The modularity-of-mind premise is a psychological argument for a MAS architecture, independent
@@ -302,18 +414,9 @@ twins" behave more rationally than the people they model.
 - Toubia et al. (2025). [Twin-2K-500](https://arxiv.org/abs/2505.17479)
 - Peng, Toubia et al. (2026). [Digital Twins are Funhouse Mirrors: Five Systematic Distortions](https://arxiv.org/abs/2509.19088)
 
-**Case study: a System-1/System-2 experimental design.** We walk through a five-condition
-design (monolithic, compute-matched, and specialized-and-gated variants) that forces agents to
-behave more like System 1 or more like System 2. Teams can build the full pipeline as a
-[final-project track](project.html#project-tracks).
-
----
-
-### Week 12: Project Work Session + Peer Critique
-
-An in-class work session and check-in. Most build work happens outside class.
-
-### Week 13: Final Project Presentations
+**A System-1/System-2 experimental design.** A five-condition design (monolithic,
+compute-matched, and specialized-and-gated variants) that forces agents to behave more like
+System 1 or more like System 2.
 
 ---
 

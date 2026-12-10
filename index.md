@@ -24,6 +24,9 @@ never allowed in human firms. Final team projects test these ideas in depth.
 
 ## Learning Goals
 
+- Design around **agent heterogeneity**: humans and LLMs of different sizes differ in
+  capability, bandwidth, cost, speed, and reliability, so routing, deferral, verification, and
+  authority are design decisions
 - Separate the three effects that get conflated in multi-agent claims — **compute** (more
   calls/ensembling), **orchestration** (having a coordinator at all), and **specialization**
   (agents that actually differ in role, viewpoint, or access)
@@ -32,6 +35,8 @@ never allowed in human firms. Final team projects test these ideas in depth.
 - Use organizational theory — interdependence, network topology, transactive memory,
   contingency theory, the theory of the firm — to generate testable hypotheses about agent
   architecture
+- Analyze how multi-agent systems **fail**: correlated failures, tight coupling, and causal
+  analysis of failure traces
 - Design and run compute-matched experiments that support real inferences about when
   multi-agent systems help
 
@@ -64,22 +69,29 @@ organizational-theory background assumed.
 
 ## The Two Pillars (plus a Closing Disanalogy)
 
-1. **MAS foundations (weeks 1–4).** When does splitting a task across coordinated agents beat a
+1. **MAS foundations (weeks 1–4).** Agents differ: humans and LLMs of different sizes vary in
+   capability, bandwidth, cost, speed, and reliability. Given that, when does splitting a task across coordinated agents beat a
    single compute-matched call, and how do you factor the task in the first place?
 2. **Organizational theory as an architecture design space (weeks 5–9).** Each idea is chosen
    because it answers, for human teams, a design question that MAS papers currently answer by
    intuition. Which task structures need which coordination mechanisms? Which network
    topologies surface good ideas? What team design predicts performance? When does a rigid
    structure beat a flexible one?
-3. **The disanalogy (week 10).** AI agents cost almost nothing to "hire" or "fire," a
+3. **Failure (week 10).** Both pillars turned toward failure: why complex systems, human and
+   MAS alike, fail through combinations of small failures rather than single faults, and how
+   to analyze a failure after the fact.
+4. **The disanalogy (week 11).** AI agents cost almost nothing to "hire" or "fire," a
    structural difference from human organizations that both pillars otherwise treat as
    analogous.
-4. **Case study (week 11).** Both pillars applied to modeling one mind as a coordinated team of
-   cognitive modules.
+
+An optional supplement applies both pillars to modeling one mind as a coordinated team of
+cognitive modules (digital twins).
 
 ## Framing Questions
 
-- **Why use multiple agents instead of a single one?** Does the task split into genuinely
+- **Why use multiple agents instead of a single one?** First, because the agents available are
+  not one kind: a cheap fast model, a strong expensive one, a tool, and a human expert call for
+  routing work to match them. Beyond that, does the task split into genuinely
   independent pieces, or does bundling it degrade a single agent's effective use of its context?
 - **What can MAS learn from organizational theory?** Matching coordination to the type of task,
   brokerage and network topology, transactive memory, and contingency theory.
@@ -89,10 +101,12 @@ organizational-theory background assumed.
 - **How are MAS similar to and different from human teams?** Coordination costs and the
   advantage of flat structures carry over. Persistent memory, career incentives, and the cost of
   hiring and firing do not.
+- **How do multi-agent systems fail?** When are layered safeguards really independent, and when
+  do a shared base model or shared context line up the holes?
 
 ## Course Logistics
 
-- **Time**: Wednesday, 1:45–4:44 PM
+- **Time**: Wednesday, 1:45–4:45 PM
 - **Location**: Towne 337
 - **Office Hours**: TBD
 - **Compute**: Problem sets and the final project require running compute-matched LLM
@@ -100,8 +114,9 @@ organizational-theory background assumed.
 
 ## Course Policies
 
-- **Readings**: Do the readings before class. Several of them (Thompson 1967, Burns & Stalker
-  1961, Mintzberg 1980, Hackman 1987) have no freely available PDF and will come through the
+- **Readings**: Do the readings before class, starting with two short
+  [pre-class readings](topics.html#before-the-first-class) before the first session. Several of
+  them (Thompson 1967, Burns & Stalker 1961, Mintzberg 1980, Hackman 1987, Perrow 1984) have no freely available PDF and will come through the
   library or the course Drive.
 
 See the [Schedule](schedule.html) for dates and deadlines,

@@ -23,7 +23,7 @@ All platforms are linked from Canvas.
 ## Weekly Cadence
 
 - **Tuesdays:** Assignments and project deliverables due at midnight; finish the week's readings
-- **Wednesdays:** Seminar (1:45–4:44 PM, Towne 337)
+- **Wednesdays:** Seminar (1:45–4:45 PM, Towne 337)
 
 ## How to Read Papers
 
@@ -62,12 +62,17 @@ All platforms are linked from Canvas.
 
 ### MAS / CS Foundations
 
+- **Chen, L., Zaharia, M. & Zou, J. (2023).** [FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance](https://arxiv.org/abs/2305.05176). arXiv:2305.05176.
+- **Chen, Y. et al. (2026).** [HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?](https://arxiv.org/abs/2612.01122) arXiv:2612.01122.
 - **Cemri, M. et al. (2025).** [Why Do Multi-Agent LLM Systems Fail?](https://arxiv.org/abs/2503.13657) arXiv:2503.13657.
 - **Du, Y. et al. (2023/2024).** [Improving Factuality and Reasoning in Language Models through Multiagent Debate](https://arxiv.org/abs/2305.14325). ICML 2024.
 - **Hsieh, C.-P. et al. (2024).** [RULER: What's the Real Context Size of Your Long-Context Language Models?](https://arxiv.org/abs/2404.06654) COLM 2024.
+- **Kim, Y. et al. (2025).** [Towards a Science of Scaling Agent Systems](https://arxiv.org/abs/2512.08296). arXiv:2512.08296.
 - **Li, X. (2026).** [When Single-Agent with Skills Replace Multi-Agent Systems and When They Fail](https://arxiv.org/abs/2601.04748). arXiv:2601.04748.
 - **Liu, N.F. et al. (2023).** [Lost in the Middle: How Language Models Use Long Contexts](https://arxiv.org/abs/2307.03172). TACL 2024.
+- **Madras, D., Pitassi, T. & Zemel, R. (2018).** [Predict Responsibly: Improving Fairness and Accuracy by Learning to Defer](https://arxiv.org/abs/1711.06664). NeurIPS 2018.
 - **Packer, C. et al. (2023).** [MemGPT: Towards LLMs as Operating Systems](https://arxiv.org/abs/2310.08560). arXiv:2310.08560.
+- **Song, H. & Wei, S. (2026).** [More Skills, Worse Agents? Skill Shadowing Degrades Performance When Expanding Skill Libraries](https://arxiv.org/abs/2605.24050). arXiv:2605.24050.
 - **Su, J. & Wu, C. (2026).** [When Do Multi-Agent Systems Outperform?](https://arxiv.org/abs/2602.08272) arXiv:2602.08272.
 - **Tran & Kiela (2026).** [Single-Agent LLMs Outperform Multi-Agent Systems on Multi-Hop Reasoning Under Equal Thinking Token Budgets](https://arxiv.org/abs/2604.02460). arXiv:2604.02460.
 - **Wang, J. et al. (2024).** [Mixture-of-Agents Enhances Large Language Model Capabilities](https://arxiv.org/abs/2406.04692). arXiv:2406.04692.
@@ -84,6 +89,7 @@ All platforms are linked from Canvas.
 - **Galbraith, J.R. (1974).** Organization Design: An Information Processing View. *Interfaces*, 4(3), 28–36.
 - **Granovetter, M.S. (1973).** The Strength of Weak Ties. *American Journal of Sociology*, 78, 1360–1380.
 - **Hackman, J.R. (1987).** The Design of Work Teams. In Lorsch (Ed.), *Handbook of Organizational Behavior.* (via library)
+- **Hu, X.E., Whiting, M.E., Gandhi, L., Watts, D.J. & Almaatouq, A. (2026).** [The Task Space: An Integrative Framework for Team Research](https://doi.org/10.1287/mnsc.2023.03544). *Management Science*.
 - **Ilgen, D.R. et al. (2005).** Teams in Organizations: From Input-Process-Output Models to IMOI Models. *Annual Review of Psychology*, 56, 517–543.
 - **Lawrence, P.R. & Lorsch, J.W. (1967).** *Organization and Environment: Managing Differentiation and Integration.* Harvard Business School Press.
 - **Leavitt, H.J. (1951).** Some Effects of Certain Communication Patterns on Group Performance. *Journal of Abnormal and Social Psychology*, 46(1), 38–50.
@@ -94,8 +100,22 @@ All platforms are linked from Canvas.
 
 ### Bridging AI-Agent Papers
 
+- **Lattimer, B., Chong, D., Nandi, A. et al. (2026).** [Agent Management Science: The New Science of Managing Agents](https://agent-sciences.org/blog/ams/). Agent Sciences Research Initiative blog.
+- **Mollick, E. (2026).** [The Dot and the Swarm](https://www.oneusefulthing.org/p/the-dot-and-the-swarm). *One Useful Thing*.
+- **Mollick, E. (2026).** [The Organizational AI Gap](https://www.oneusefulthing.org/p/the-organizational-ai-gap). *One Useful Thing*.
 - **Muralidharan, R. et al. (2025).** [Can Lessons From Human Teams Be Applied to Multi-Agent Systems? The Role of Structure, Diversity, and Interaction Dynamics](https://arxiv.org/abs/2510.07488). arXiv:2510.07488.
 - **Pappu, A. et al. (2026).** [Multi-Agent Teams Hold Experts Back](https://arxiv.org/abs/2602.01011). arXiv:2602.01011.
+- **Qadri, R. et al. (2026).** [Working with Agentic 'Teammates': When a New Organizational Actor Collides with the Human Ecosystem of Work](https://arxiv.org/abs/2609.29901). arXiv:2609.29901.
+- **Wu, S., Pappu, A., … Zou, J. (2026).** [Measuring AI Agents as Teammates with Collaborative Intelligence](https://arxiv.org/abs/2611.02633). arXiv:2611.02633.
+
+### Failure and Safety
+
+- **Bainbridge, L. (1983).** [Ironies of Automation](https://doi.org/10.1016/0005-1098(83)90046-8). *Automatica*, 19(6), 775–779.
+- **Cook, R.I. (1998).** [How Complex Systems Fail](https://how.complexsystems.fail/). Cognitive Technologies Laboratory, University of Chicago.
+- **Hall, A., Wang, H., Zou, C., McCain, M. & Ganguli, D. (2026).** [The Political Economy of Multi-Agent Governance](https://www.anthropic.com/research/multi-agent-governance). Anthropic Research.
+- **Leveson, N.G. (2011).** [*Engineering a Safer World: Systems Thinking Applied to Safety*](https://doi.org/10.7551/mitpress/8179.001.0001). MIT Press (open access).
+- **Perrow, C. (1984).** *Normal Accidents: Living with High-Risk Technologies.* Basic Books. Ch. 3. (via library)
+- **Reason, J. (2000).** [Human Error: Models and Management](https://pmc.ncbi.nlm.nih.gov/articles/PMC1117770/). *BMJ*, 320, 768–770.
 
 ### Case-Study Systems
 
