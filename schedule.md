@@ -3,30 +3,28 @@ layout: default
 title: Schedule
 ---
 
-## Course Schedule
+## Spring 2027 Schedule
 
-This is the tentative calendar for Spring 2027. Class meets Wednesdays, 1:45–4:45 PM, in Towne
-337. Assignments are due Tuesday at midnight, the night before class.
+Class meets Wednesdays, 1:45–4:45 PM, Towne 337. Meeting numbers exclude spring break. There are 14 meetings: 13 regular content classes and final presentations on April 28.
 
-For each week's content, readings, and case studies, see [Topics & Readings](topics.html).
-Project deliverables are described in detail under [Final Project](project.html).
+See [Topics & Readings](topics.html) for content and required readings, [Assignments](assignments.html) for submission expectations, and [Final Project](project.html) for checkpoints. Final-report submission on May 4 is proposed and will be confirmed before publication in Canvas.
 
-| Week | Content | Date | Notes |
-|------|---------|------|-------|
-| 0 | Before the first class: Lattimer et al., *Agent Management Science*; Mollick, *The Organizational AI Gap* | — | See [Topics](topics.html#before-the-first-class) |
-| 1 | Agents are heterogeneous — and why multi-agent at all? | Wed Jan 20 | First day of classes |
-| 2 | Decomposition: how and why to factor a system into multiple agents | Wed Jan 27 | **PS1 released** |
-| 3 | Context, not capability, is often the real constraint | Wed Feb 3 | |
-| 4 | Specialization vs. homogeneous decomposition | Wed Feb 10 | **PS1 due** Tue Feb 9 |
-| 5 | Organizations as information-processing systems | Wed Feb 17 | **PS2 released** |
-| 6 | Mapping interdependence to MAS architecture | Wed Feb 24 | **Project: Team Formation due** Tue Feb 23 |
-| 7 | Communication topology, weak ties, structural holes | Wed Mar 3 | |
-| — | **Spring Break** | Wed Mar 10 | no class |
-| 8 | Team design and transactive memory | Wed Mar 17 | **Project: Proposal due** Tue Mar 16; design review in class |
-| 9 | Contingency theory, and the anti-MAS evidence | Wed Mar 24 | |
-| 10 | Why complex systems fail: multiple failures, coupling, and failure analysis | Wed Mar 31 | **PS2 due** Tue Mar 30 |
-| 11 | Computers vs. humans as agents: startup costs and the theory of the firm | Wed Apr 7 | **Project: Midpoint check-in** |
-| 12 | Project work session + peer critique | Wed Apr 14 | |
-| 13 | Final project presentations | Wed Apr 21 | |
-| — | TBD | Wed Apr 28 | Last Wednesday of classes |
-| — | Final Report due | TBD (finals period, May 7–17) | no class |
+All response and homework deadlines below are at **6 PM America/New_York**. HW numbers refer to the meeting that generated the work; responses prepare students for the listed meeting. Each listed RR and HW is 10 points.
+
+| Meeting | Class / attendance | Reading response due | Homework from this meeting due | Homework focus or replacement |
+|---:|---|---|---|---|
+| 1 | Jan 20 | RR01 Jan 19 | HW01 Jan 26 | Agent inventory and strong single-agent comparison |
+| 2 | Jan 27 | RR02 Jan 26 | HW02 Feb 2 | Decomposition contrast |
+| 3 | Feb 3 | RR03 Feb 2 | HW03 Feb 9 | Context / information allocation experiment |
+| 4 | Feb 10 | RR04 Feb 9 | HW04 Feb 16 | Team formation |
+| 5 | Feb 17 | RR05 Feb 16 | HW05 Feb 23 | Interdependence and coordination experiment |
+| 6 | Feb 24 | RR06 Feb 23 | HW06 Mar 2 | Architecture pilot; use scoping feedback |
+| 7 | Mar 3 | RR07 Mar 2 | HW07 Mar 16 | Project proposal |
+| — | Mar 10: no class | None | None | Spring break |
+| 8 | Mar 17 | RR08 Mar 16 | HW08 Mar 23 | Expertise routing / project control experiment |
+| 9 | Mar 24 | RR09 Mar 23 | HW09 Mar 30 | Midpoint check-in record |
+| 10 | Mar 31 | RR10 Mar 30 | HW10 Apr 6 | Shared state / replication / project results |
+| 11 | Apr 7 | RR11 Apr 6 | HW11 Apr 13 | Failure analysis and controlled remedy |
+| 12 | Apr 14 | RR12 Apr 13 | HW12 Apr 20 | Draft project report and artifact |
+| 13 | Apr 21 | RR13 Apr 20 | Final project preparation replaces standalone HW | Regular content class: organizational design synthesis and architecture selection for new tasks |
+| 14 | Apr 28 | Presentations instead | Final report May 4, proposed | Presentations; subsequent final revision |

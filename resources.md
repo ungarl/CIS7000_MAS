@@ -6,24 +6,24 @@ title: Resources
 ## Course Infrastructure
 
 | Platform | Purpose |
-|----------|---------|
-| Canvas | Assignment submission, grades, links |
-| Google Drive | Readings, including library-sourced chapters |
-| Ed Discussion | Q&A and discussions |
+|---|---|
+| Course webpage | Syllabus, schedule, reading links, slides, assignment specifications |
+| GitHub | Code and reproducible artifacts |
+| Canvas | Submissions, grades, announcements, and course discussions |
+| A-plus in Canvas | Attendance tracking |
+| Course Materials @ Penn Libraries in Canvas | Restricted readings and book excerpts |
 
-All platforms are linked from Canvas.
+Google Drive is not required. Use open paper links where available and library reserves for restricted material. Course-specific links will be added when available.
 
 ## Getting Help
 
-- **Ed Discussion**: Best for questions that might help others
-- **Office Hours**: TBD
-- **Email**: Only for things not related to the course. Use Ed for technical questions, and
-  private Ed posts for personal problems, grading issues, etc.
+Use Canvas for course questions and announcements; contact the instructor privately for personal or grading matters. Office hours: TBD.
 
 ## Weekly Cadence
 
-- **Tuesdays:** Assignments and project deliverables due at midnight; finish the week's readings
-- **Wednesdays:** Seminar (1:45–4:45 PM, Towne 337)
+- **Tuesday, 6 PM America/New_York:** advance reading response and previous meeting's homework. See the [Schedule](schedule.html) for exact dates and project replacements.
+- **Wednesday, 1:45–4:45 PM:** seminar, Towne 337.
+- No class or deadline during spring break. Meeting 13 is a normal content class; meeting 14 is final presentations.
 
 ## How to Read Papers
 
@@ -52,7 +52,7 @@ All platforms are linked from Canvas.
 
 ### Questions to Consider for This Course
 - Is the multi-agent system compared to a **compute-matched** single-agent baseline?
-- Is the gain due to compute, orchestration, or specialization?
+- Is the gain due to compute, orchestration, specialization, or information allocation?
 - What decomposition pattern does the system use, and what type of interdependence does it assume?
 - What would the organizational-theory reading for this week predict?
 - *(Org-theory readings)* What is the specific, testable claim this makes about agent architecture?

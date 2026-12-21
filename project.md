@@ -5,42 +5,44 @@ title: Final Project
 
 ## Overview
 
-The final project is the course's main deliverable and 50% of the grade. Teams of 2–3 students
-take one of the course's ideas and test it in depth. Teams propose and get feedback partway
-through the semester, build over the final weeks, and present in week 13. Most build work happens
-outside class. The week 12 in-class work session is a check-in, not the only time you have to
-build.
+Teams of 2–3 students test an organizational mechanism in depth. The final project is **40%** of the course grade, assessed with one holistic score out of **10 points**, including the presentation and final report. Informative negative results are welcome.
+
+Use the CIS6220 checkpoint sequence: team formation, scoping meeting, proposal, midpoint check-in, draft report, presentations, and revised final report. Checkpoint hand-ins replace weekly homework and receive homework credit; they are not additional final-project grades. Each member supplies a short contribution and interpretation note with team milestone submissions.
+
+**Submit all project deliverables on Canvas**, including checkpoint hand-ins, presentation slides, and the final report and artifact. For code hosted on GitHub, submit the repository link and exact revision in Canvas.
 
 ## Timeline
 
-Deliverables are due **Tuesday at midnight**, the night before class.
+All submission times are America/New_York. The final-report date remains proposed.
 
-| Week | Milestone | Deliverable | Due |
-|------|-----------|-------------|-----|
-| Week 6 | Team Formation | Team members, team name, and the track you're considering | Tue Feb 23 |
-| Week 8 | Proposal | 1–2 page proposal; design review in class | Tue Mar 16 |
-| Week 11 | Midpoint Check-in | Meet with the instructor/TA; preliminary results | during Week 11 |
-| Week 12 | Work Session + Peer Critique | In-class check-in and critique | Wed Apr 14 |
-| Week 13 | Presentations | In-class presentation | Wed Apr 21 |
-| Finals | Final Report | Written report and code | TBD |
+| Checkpoint | Date | Deliverable |
+|---|---|---|
+| Team formation | Feb 16, 6 PM | HW04: team name, members, and 1–2 paragraphs of initial interests |
+| Scoping meeting | Feb 24–Mar 2 | 15-minute meeting with assigned TA/instructor before writing the proposal; no extra graded hand-in |
+| Proposal | Mar 16, 6 PM | HW07: one-page proposal |
+| Midpoint check-in | Mar 24–30; record due Mar 30, 6 PM | HW09: meeting with TA/instructor, results so far, main uncertainty, and agreed next steps |
+| Draft report | Apr 20, 6 PM | HW12: coherent draft and runnable artifact; receive written feedback outside class |
+| Presentations | Apr 28, in class | Slides due 1:45 PM; time slots depend on team count |
+| Final report and artifact | **May 4, 6 PM — proposed** | Revised report, reproducible code, and response to feedback |
+
+Meeting 13 on April 21 remains a normal content class. Project feedback and team meetings take place outside class. The final report follows presentations so teams can incorporate feedback.
 
 ## Project Tracks
 
 You may propose your own project. The tracks below come with a ready-made research question.
 
-1. **Extend the synthetic decomposition study.** Move from PS1 to the variant with dependent
+1. **Extend the synthetic decomposition study.** Extend a weekly decomposition experiment to the variant with dependent
    subtasks, or to a real benchmark. Connect the result to a specific organizational theory's
    prediction.
-2. **An architecture motivated by organizational theory.** Build and evaluate one against a naive
-   baseline. Examples: dynamic structure switching based on contingency theory, or a
+2. **An architecture motivated by organizational theory.** Build and evaluate one against a strong single-agent system and relevant fixed architecture. Examples: dynamic structure switching based on contingency theory, or a
    communication topology optimized for Burt's network constraint.
 3. **Theory of the firm.** Design and test a "spot-contracted" MAS, where agents are instantiated
    and discarded per task rather than assigned persistent roles. Compare it to a fixed-role
-   baseline. This track follows directly from week 11's argument that hiring costs are near zero.
+   baseline. This track follows directly from meeting 12's argument that hiring costs are near zero.
 4. **Failure analysis.** Measure failure correlation in a layered MAS. Does adding a critic or
    verifier agent reduce end-to-end error as much as an independence assumption predicts, and
    does a verifier on a *different* base model help more than one on the same model? Include a
-   CAST-style causal analysis of representative failures. This track follows from week 10.
+   CAST-style causal analysis of representative failures. This track follows from meeting 11.
 5. **Digital twins.** Implement the five-condition grid (monolithic, compute-matched, and
    specialized-and-gated variants) on [Twin-2K-500](https://arxiv.org/abs/2505.17479). Test
    whether specializing into System 1 and System 2 reduces the hyper-rationality gap on the
@@ -50,25 +52,14 @@ You may propose your own project. The tracks below come with a ready-made resear
 
 ## Proposal
 
-The proposal (1–2 pages) should cover:
+One page covering the question, motivation, related work, organizational mechanism, approach, evaluation, and compute/data needs. State the prediction, strongest single-agent baseline, competing explanation, and discriminating control. Consult late-semester readings early if they motivate your project.
 
-1. **Question**: What claim about multi-agent architecture are you testing?
-2. **Theory**: Which reading motivates it, and what does that theory predict?
-3. **Design**: Conditions, baselines, and how you will match compute across them
-4. **Evaluation**: Tasks, metrics, and what result would count as support vs. refutation
-5. **Plan and budget**: Milestones and estimated API cost
+## Final Report and Artifact
 
-## Final Report
+Write a short research paper: abstract, introduction, related work, methods, experiments, discussion and limitations, and conclusion. Explain what the evidence changes about the motivating organizational theory and the architecture-selection claim. Report length will be specified in the final prompt.
 
-The report should be written as a short research paper: introduction and motivation, related
-work, experimental design, results, and discussion. The discussion should state what the result
-implies for MAS design and for the organizational theory you tested.
+Include runnable code, fixed configurations, model identifiers, run dates, prompts, benchmark versions, cost logs, and permitted traces. State contributions and substantial AI assistance. Freeze evaluation choices before held-out testing; distinguish pilot evidence from generalization claims.
 
 ## Evaluation
 
-Projects are evaluated on:
-- Clarity and importance of the question
-- Quality of the experimental design, especially compute matching and baselines
-- Validity of the inferences drawn from the results
-- Connection to the course readings
-- Quality of the presentation and the write-up
+One holistic score out of 10 considers the clarity of the question, connection to organizational theory, strength of baselines and controls, validity and scope of the conclusions, reproducibility, response to feedback, and communication. There are no criterion-level point allocations. Follow the [evaluation protocol](assignments.html#evaluation-expectations).

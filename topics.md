@@ -3,6 +3,28 @@ layout: default
 title: Topics & Readings
 ---
 
+## Required Readings by Meeting
+
+This table defines the required reading units; the detailed sections below provide supplementary context and cases, not additional required reading. Book readings are focused excerpts; exact pages and course notes will be posted before each meeting. Project deadlines are on the [Schedule](schedule.html).
+
+| Meeting / date |Topic | Required reading units | Companion readings / cases | Activity and research milestone |
+|---|---|---|---|---|
+| 1 / Jan 20 | Heterogeneous agents: why multi-agent at all? | Kim et al. 2025 (*Towards a Science of Scaling Agent Systems*); Tran & Kiela 2026 | Madras et al. 2018; *FrugalGPT*; MAST overview; Anthropic research system; Mollick, *The Dot and the Swarm* | Define the agent inventory and a strong single-agent baseline. Introduce mechanism → operationalization → prediction → competing explanation → discriminating experiment. |
+| 2 / Jan 27 | Decomposition and the formal design space | Course notes on decomposition and the three graphs; Xu et al. 2025 (model and assumptions excerpt) | MetaGPT, ChatDev, Magentic-One previews | Distinguish task dependencies, communication, and authority. Derive a simple parallelism/coordination break-even condition. Launch the decomposition experiment. |
+| 3 / Feb 3 | Context, information allocation, and task dependence | Liu et al. 2023 (*Lost in the Middle*); Xu et al. 2025 (full reading) | Su & Wu 2026; MemGPT/Letta; RULER; Song & Wei 2026; *HandsOffBench* | Test a context-interference mechanism and a competing explanation. Discuss the decomposition experiment; initial project question. |
+| 4 / Feb 10 | Specialization, ensembling, and experimental identification | X-MAS 2025; Żywot et al. 2026 | Du et al. 2023; *Mixture-of-Agents*; benchmark-methodology notes | Separate model/role specialization from evidence partitioning. Design paired comparisons, budget sweeps, and uncertainty estimates. |
+| 5 / Feb 17 | Organizations as information-processing systems | Galbraith 1974; Thompson 1967 (selected excerpts from ch. 1–5) | Hu et al. 2026, *The Task Space*; MetaGPT | Translate pooled, sequential, and reciprocal interdependence into measurable task properties. Launch an organizational-mechanism pilot. |
+| 6 / Feb 24 | Matching interdependence to architecture | Muralidharan et al. 2025; course case packet on ChatDev and Magentic-One | Revisit MetaGPT; a specific AutoGen application | Classify systems using all three graphs. Predict when fixed handoffs fail and design a dependency-density intervention. |
+| 7 / Mar 3 | Communication topology, weak ties, and brokerage | Granovetter 1973; Burt 2004 (selected theory and results) | Leavitt 1949; Obstfeld 2005; AI co-scientist; handoff architectures | Test brokerage while controlling information overlap and communication budget. Peer review of experimental validity. |
+| — / Mar 10 | Spring break: no class | — | — | — |
+| 8 / Mar 17 | Team design, transactive memory, and knowledge | Wegner 1987; Fagin et al. 1995, *Reasoning About Knowledge* (selected introductory excerpts) | Hackman 1987; Ancona & Caldwell 1992; Ilgen et al. 2005; Qadri et al. 2026; Wu, Zou et al. 2026; A2A | Distinguish knowing who knows from pooled knowledge. Perturb expertise-directory accuracy and measure routing regret. |
+| 9 / Mar 24 | Contingency theory and evidence against MAS | Burns & Stalker 1961 (mechanistic/organic excerpts); *Multi-Agent Teams Hold Experts Back* (2026) | Mintzberg 1980; Li 2026; Lattimer et al. 2026; Cognition cases | Predict architecture × uncertainty interactions, including possible ranking reversals. Freeze the main evaluation protocol before held-out testing. |
+| 10 / Mar 31 | Shared state, execution protocols, and replication clinic | Course notes on shared-state coordination; Hall et al. 2026, *The Political Economy of Multi-Agent Governance* | Magentic-One ledgers; ownership and first-claim conventions | Lab: inject stale reads, duplicate retries, and concurrent writes. Repair the protocol. Peer-run a project baseline and audit cost accounting. |
+| 11 / Apr 7 | Why complex systems fail | Cook 1998; Leveson 2011 (selected STAMP/CAST and Black Hawk case excerpts, ch. 4–5) | Reason 2000; Perrow 1984 ch. 3; Bainbridge 1983; MAST traces | Analyze interacting failures and marginal verifier value under correlated error. Project failure-analysis exercise. |
+| 12 / Apr 14 | Computers vs. humans: transaction costs and the theory of the firm | Coase 1937; course notes comparing ephemeral and persistent agent teams | Revisit A2A, Ilgen et al., and Mollick's span-of-control question | Which costs vanish, persist, or grow? Vary onboarding, task recurrence, and memory value; predict ephemeral/persistent architecture rankings. |
+| 13 / Apr 21 | Organizational design synthesis: choosing architectures for new tasks | Revisit Galbraith, Thompson, Burns & Stalker, and Coase | Earlier course experiments | Predict architecture rankings from task interdependence, uncertainty, information distribution, and coordination costs; design a test on a new task. |
+| 14 / Apr 28 | Final project presentations | — | — | Present the prediction, test, and revision to the theory. Final report follows presentations; see the project timeline. |
+
 ## Course Topics & Readings
 
 This page is the week-by-week curriculum: each week's topic, readings, and case-study system.
@@ -19,21 +41,21 @@ ideas onto real architecture decisions.
 
 ## Before the First Class
 
-Two short blog posts that come at the course's question from opposite directions.
+Read Lattimer et al. before class; Mollick is an optional companion. RR01 is due January 19 at 6 PM.
 
 - Lattimer, Chong, Nandi et al. (2026). [Agent Management Science: The New Science of Managing Agents](https://agent-sciences.org/blog/ams/) (about 30 minutes).
   It states the course's premise in one place: management science is a source of testable
   hypotheses for agent design. It also previews the course's arc: explore/exploit and the
   organization-design literature (week 5), groupthink in communicating agents (week 7),
   contingency theory (week 9, where we return to it), and how agents differ from people
-  (week 11).
-- Mollick (2026). [The Organizational AI Gap](https://www.oneusefulthing.org/p/the-organizational-ai-gap) (about 20 minutes).
+  (meeting 12).
+- **Optional:** Mollick (2026). [The Organizational AI Gap](https://www.oneusefulthing.org/p/the-organizational-ai-gap) (about 20 minutes).
   The same question, from practice. AI is still "single-player": one person with one AI or
   one fleet of agents, so organizations gain little. Mollick's 2×2 of "multiplayer" AI (AI as
   participant vs. as tool, crossed with incremental vs. disruptive change) gives four cases:
   AI teammates (week 8), shared skill libraries (week 3), "dark/twilight factories" of agent
   teams (weeks 5–6), and AI as an organizational operating system with an "infinite span of
-  control" (week 11).
+  control" (meeting 12).
 
 ---
 
@@ -322,7 +344,13 @@ differentiation vs. integration
 
 ## Failure
 
-### Week 10: Why Complex Systems Fail — Multiple Failures, Coupling, and Failure Analysis
+### Week 10: Shared State, Execution Protocols, and Replication
+
+Required: course notes on shared-state coordination; Hall et al. (2026), *The Political Economy of Multi-Agent Governance*. Examine stale reads, duplicate retries, concurrent writes, ownership, and first-claim conventions. Repair a protocol, then peer-run a project baseline and audit resource accounting. Companion case: Magentic-One ledgers.
+
+---
+
+### Week 11: Why Complex Systems Fail — Multiple Failures, Coupling, and Failure Analysis
 
 "Catastrophe requires multiple failures" (Cook). Layered defenses only work if failures are
 independent, but agents on the same base model share blind spots, so critic and verifier chains
@@ -365,7 +393,7 @@ tight coupling; correlated failures; STAMP/CAST
 
 ## The Disanalogy
 
-### Week 11: Computers vs. Humans as Agents — Startup Costs and the Theory of the Firm
+### Week 12: Computers vs. Humans as Agents — Startup Costs and the Theory of the Firm
 
 AI agents cost almost nothing to spin up, clone, or discard. There is no hiring or firing
 friction, no career incentive, and by default no relationship history. Human teams are different:
@@ -385,17 +413,19 @@ arithmetic grows explosively with the number of reports. Does an AI coordinator 
 
 **Case:** This week's case is an argument rather than an architecture. Revisit Agent2Agent's
 discovery model from week 8 through a market-vs-hierarchy lens instead of a directory lens, and
-Hall et al.'s finding (week 10) that rules beat prices.
+Hall et al.'s finding (meeting 11) that rules beat prices.
 
 **Key concepts:** transaction costs; make vs. buy; market vs. hierarchy; span of control
 
 ---
 
-### Week 12: Project Work Session + Peer Critique
+### Week 13: Organizational Design Synthesis
 
-An in-class work session and check-in. Most build work happens outside class.
+A full content class on choosing architectures for new tasks. Revisit Galbraith, Thompson, Burns & Stalker, and Coase. Predict architecture rankings from interdependence, uncertainty, information distribution, and coordination costs, then design a discriminating experiment. RR13 is due April 20 at 6 PM. Project feedback takes place outside class.
 
-### Week 13: Final Project Presentations
+### Week 14: Final Project Presentations
+
+April 28. Present the mechanism, prediction, competing explanation, experimental evidence, and revision to the theory. See [Final Project](project.html) for submission dates.
 
 ---
 

@@ -3,124 +3,57 @@ layout: default
 title: Home
 ---
 
-<div class="course-header">
-  <h1>CIS 7000: Designing Multi-agent Systems</h1>
-  <p class="subtitle">Spring 2027 | University of Pennsylvania | <strong>PRELIMINARY</strong></p>
-  <p class="instructor">Instructor: Professor Lyle Ungar</p>
-</div>
+# CIS 7000-001: Designing Multi-agent Systems
+
+**Spring 2027 · University of Pennsylvania · Preliminary**
+
+Instructor: Professor Lyle Ungar
+
+Wednesdays, 1:45–4:45 PM · Towne 337 · Office hours TBD
 
 ## Course Overview
 
-This seminar addresses the design of multi-agent LLM systems: when does splitting a task across
-coordinated agents beat a single well-prompted, compute-matched call, and how do you factor the
-task in the first place? Today, decisions like task decomposition, agent roles, and
-communication topology are made largely by intuition. We'll read the current
-multi-agent-systems literature — both theory and deployed systems — then turn to organizational
-theory, which has spent sixty years solving the analogous coordination problem for human
-organizations, treating its results as testable hypotheses about agent architecture. We close by
-examining where the analogy breaks: AI agents' near-zero cost to instantiate or discard has no
-human-hiring equivalent, and may push multi-agent systems toward structures transaction costs
-never allowed in human firms. Final team projects test these ideas in depth.
+This PhD-level seminar asks when a coordinated multi-agent LLM system beats a strong single-agent system, and how to predict the right architecture for a new task. Both systems may use tools, iterative execution, memory management, and revision. We distinguish gains from compute, orchestration, specialization, and information allocation. Organizational theory is a central source of mechanisms and testable hypotheses: how interdependence shapes coordination, how networks distribute information, how teams learn who knows what, and how structure should change with uncertainty. We translate those ideas into architectural interventions, identify competing explanations, and test predictions on held-out tasks. We close by examining where the human analogy breaks, including which transaction costs disappear or persist when agents are cheap to instantiate. Final projects develop and test an architecture-selection claim, with informative negative results valued alongside positive ones.
 
-## Learning Goals
+## Prerequisites and Learning Goals
 
-- Design around **agent heterogeneity**: humans and LLMs of different sizes differ in
-  capability, bandwidth, cost, speed, and reliability, so routing, deferral, verification, and
-  authority are design decisions
-- Separate the three effects that get conflated in multi-agent claims — **compute** (more
-  calls/ensembling), **orchestration** (having a coordinator at all), and **specialization**
-  (agents that actually differ in role, viewpoint, or access)
-- Know the core **decomposition patterns** (functional/role-based, hierarchical, sequential
-  pipeline, parallel/ensemble, reciprocal/debate) and their characteristic failure modes
-- Use organizational theory — interdependence, network topology, transactive memory,
-  contingency theory, the theory of the firm — to generate testable hypotheses about agent
-  architecture
-- Analyze how multi-agent systems **fail**: correlated failures, tight coupling, and causal
-  analysis of failure traces
-- Design and run compute-matched experiments that support real inferences about when
-  multi-agent systems help
+CIS 7000 special-topics seminar for PhD students and research-oriented MS students. Assume comfort with LLM APIs or agent frameworks, basic algorithms and probability, and statistical reasoning about paired experiments and uncertainty. No organizational-theory background is assumed.
+
+By the end of the course, students should be able to:
+
+- Represent a MAS through its task dependencies, local information, communication protocol, and decision rights.
+- Translate an organizational mechanism into an architectural intervention and a falsifiable prediction, stating which assumptions transfer from people to agents.
+- Derive and critique simple models of coordination cost, information loss, routing, and correlated failure.
+- Compare architectures against strong baselines under explicit resource constraints and evaluate generalization to held-out tasks.
+- Produce a reproducible research artifact and explain what its results change about the motivating theory.
 
 ## Course Structure
 
-A weekly three-hour seminar built around discussion of the readings (mandatory attendance), two
-problem sets, and a substantial team final project.
+Fourteen three-hour meetings: 13 content classes and final presentations on April 28. Organizational theory supplies mechanisms that we operationalize and test through weekly experiments. Meeting 13 (April 21) is a full content class on organizational design synthesis and architecture selection; project feedback happens outside class.
 
-## Prerequisites
-
-PhD/MS students. Assumes comfort with LLM APIs and agent frameworks (LangGraph, AutoGen, or
-similar) and enough statistics to read a compute-matched experimental design. No
-organizational-theory background assumed.
+**mechanism → operationalization → prediction → competing explanation → discriminating experiment**
 
 ## Grading
 
 | Component | Weight |
-|-----------|--------|
-| Attendance and Participation | 20% |
-| Problem Sets (2) | 30% |
-| Final Project | 50% |
+|---|---:|
+| Advance reading responses | 20% |
+| Weekly vibe-coded experiments / project checkpoints | 30% |
+| Final project | 40% |
+| Seminar participation and peer critique | 10% |
 
-- **Attendance and participation.** Attendance is mandatory. Seminars only work if you've done
-  the reading and are ready to argue a position, not just listen.
-- **Problem sets.** PS1 is individual and scored by exact match. PS2 is done in pairs and graded
-  on the quality of the experimental design and the inferences drawn, not on exact match. See
-  [Assignments](assignments.html).
-- **Final project.** A team project (2–3 students) that is proposed and reviewed partway through
-  the semester and presented in week 13. See [Final Project](project.html).
+Each assignment receives one holistic score out of **10 points**, without criterion-level point allocations. Project checkpoints replace that week's homework. The final project receives one integrated score, including the presentation and final report. **No midterm or final exam.**
 
-## The Two Pillars (plus a Closing Disanalogy)
+**Attendance:** You may miss up to two of the 14 class meetings without an attendance penalty; no explanation is required or expected.
 
-1. **MAS foundations (weeks 1–4).** Agents differ: humans and LLMs of different sizes vary in
-   capability, bandwidth, cost, speed, and reliability. Given that, when does splitting a task across coordinated agents beat a
-   single compute-matched call, and how do you factor the task in the first place?
-2. **Organizational theory as an architecture design space (weeks 5–9).** Each idea is chosen
-   because it answers, for human teams, a design question that MAS papers currently answer by
-   intuition. Which task structures need which coordination mechanisms? Which network
-   topologies surface good ideas? What team design predicts performance? When does a rigid
-   structure beat a flexible one?
-3. **Failure (week 10).** Both pillars turned toward failure: why complex systems, human and
-   MAS alike, fail through combinations of small failures rather than single faults, and how
-   to analyze a failure after the fact.
-4. **The disanalogy (week 11).** AI agents cost almost nothing to "hire" or "fire," a
-   structural difference from human organizations that both pillars otherwise treat as
-   analogous.
+Attendance is recorded in A-plus. Participation reflects preparation, engagement with evidence, constructive peer critique, and listening—not frequency of speaking.
 
-An optional supplement applies both pillars to modeling one mind as a coordinated team of
-cognitive modules (digital twins).
+## Weekly Cadence and Infrastructure
 
-## Framing Questions
+Reading responses are due Tuesday at **6 PM America/New_York** before meetings 1–13; the preceding meeting's homework is due at the same time. No class or deadline during spring break. Final project preparation replaces standalone homework after meeting 13.
 
-- **Why use multiple agents instead of a single one?** First, because the agents available are
-  not one kind: a cheap fast model, a strong expensive one, a tool, and a human expert call for
-  routing work to match them. Beyond that, does the task split into genuinely
-  independent pieces, or does bundling it degrade a single agent's effective use of its context?
-- **What can MAS learn from organizational theory?** Matching coordination to the type of task,
-  brokerage and network topology, transactive memory, and contingency theory.
-- **What are the main MAS architectures, and their pros and cons?** Flat, star, pipeline,
-  hierarchical, debate, and broker designs, plus dynamic ones that switch structure. Each maps to
-  an organizational analog and has a characteristic failure mode.
-- **How are MAS similar to and different from human teams?** Coordination costs and the
-  advantage of flat structures carry over. Persistent memory, career incentives, and the cost of
-  hiring and firing do not.
-- **How do multi-agent systems fail?** When are layered safeguards really independent, and when
-  do a shared base model or shared context line up the holes?
+This webpage holds the syllabus, schedule, reading links, slides, and assignment specifications; GitHub holds code. Canvas handles submissions, grades, announcements, A-plus attendance, and restricted readings through Course Materials @ Penn Libraries. **Hand in all homework and final-project deliverables on Canvas.** Google Drive is not required. Canvas and code links will be added when available.
 
-## Course Logistics
+Before the first class, read Lattimer et al., [Agent Management Science](https://agent-sciences.org/blog/ams/); Mollick's [The Organizational AI Gap](https://www.oneusefulthing.org/p/the-organizational-ai-gap) is optional. Submit RR01 by January 19 at 6 PM.
 
-- **Time**: Wednesday, 1:45–4:45 PM
-- **Location**: Towne 337
-- **Office Hours**: TBD
-- **Compute**: Problem sets and the final project require running compute-matched LLM
-  experiments. Details on API access will be posted on Canvas.
-
-## Course Policies
-
-- **Readings**: Do the readings before class, starting with two short
-  [pre-class readings](topics.html#before-the-first-class) before the first session. Several of
-  them (Thompson 1967, Burns & Stalker 1961, Mintzberg 1980, Hackman 1987, Perrow 1984) have no freely available PDF and will come through the
-  library or the course Drive.
-
-See the [Schedule](schedule.html) for dates and deadlines,
-[Topics & Readings](topics.html) for weekly content, readings, and case studies,
-[Assignments](assignments.html) for the problem sets,
-[Resources](resources.html) for course infrastructure and the full bibliography, and
-[Final Project](project.html) for project tracks and deliverables.
+See [Schedule](schedule.html), [Topics & Readings](topics.html), [Assignments](assignments.html), [Final Project](project.html), and [Resources](resources.html).
