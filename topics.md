@@ -9,7 +9,7 @@ This table defines the required reading units; the detailed sections below provi
 
 | Meeting / date |Topic | Required reading units | Companion readings / cases | Activity and research milestone |
 |---|---|---|---|---|
-| 1 / Jan 20 | Heterogeneous agents: why multi-agent at all? | Kim et al. 2025 (*Towards a Science of Scaling Agent Systems*); Tran & Kiela 2026 | Madras et al. 2018; *FrugalGPT*; MAST overview; Anthropic research system; Mollick, *The Dot and the Swarm* | Define the agent inventory and a strong single-agent baseline. Introduce mechanism → operationalization → prediction → competing explanation → discriminating experiment. |
+| 1 / Jan 20 | Heterogeneous agents: why multi-agent at all? | Lattimer et al. 2026 (*Agent Management Science*) | Mollick, *The Organizational AI Gap*; Kim et al. 2025 (*Towards a Science of Scaling Agent Systems*); Tran & Kiela 2026; Madras et al. 2018; *FrugalGPT*; MAST overview; Anthropic research system; Mollick, *The Dot and the Swarm* | Define the agent inventory and a strong single-agent baseline. Introduce mechanism → operationalization → prediction → competing explanation → discriminating experiment. |
 | 2 / Jan 27 | Decomposition and the formal design space | Course notes on decomposition and the three graphs; Xu et al. 2025 (model and assumptions excerpt) | MetaGPT, ChatDev, Magentic-One previews | Distinguish task dependencies, communication, and authority. Derive a simple parallelism/coordination break-even condition. Launch the decomposition experiment. |
 | 3 / Feb 3 | Context, information allocation, and task dependence | Liu et al. 2023 (*Lost in the Middle*); Xu et al. 2025 (full reading) | Su & Wu 2026; MemGPT/Letta; RULER; Song & Wei 2026; *HandsOffBench* | Test a context-interference mechanism and a competing explanation. Discuss the decomposition experiment; initial project question. |
 | 4 / Feb 10 | Specialization, ensembling, and experimental identification | X-MAS 2025; Żywot et al. 2026 | Du et al. 2023; *Mixture-of-Agents*; benchmark-methodology notes | Separate model/role specialization from evidence partitioning. Design paired comparisons, budget sweeps, and uncertainty estimates. |
@@ -41,7 +41,7 @@ ideas onto real architecture decisions.
 
 ## Before the First Class
 
-Read Lattimer et al. before class; Mollick is an optional companion. RR01 is due January 19 at midnight (11:59 PM) ET.
+Read Lattimer et al. before class; the other three readings are optional. RR01 is due January 19 at midnight (11:59 PM) ET.
 
 - Lattimer, Chong, Nandi et al. (2026). [Agent Management Science: The New Science of Managing Agents](https://agent-sciences.org/blog/ams/) (about 30 minutes).
   It states the course's premise in one place: management science is a source of testable
@@ -56,6 +56,10 @@ Read Lattimer et al. before class; Mollick is an optional companion. RR01 is due
   AI teammates (week 8), shared skill libraries (week 3), "dark/twilight factories" of agent
   teams (weeks 5–6), and AI as an organizational operating system with an "infinite span of
   control" (meeting 12).
+- **Optional:** Kim et al. (2025). [Towards a Science of Scaling Agent Systems](https://arxiv.org/abs/2512.08296).
+  A controlled comparison of single-agent and multi-agent architectures across models and tasks.
+- **Optional:** Tran & Kiela (2026). [Single-Agent LLMs Outperform Multi-Agent Systems on Multi-Hop Reasoning Under Equal Thinking Token Budgets](https://arxiv.org/abs/2604.02460).
+  What happens to the multi-agent advantage when compute is matched.
 
 ---
 
