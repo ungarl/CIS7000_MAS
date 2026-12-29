@@ -7,9 +7,9 @@ title: Schedule
 
 Class meets Wednesdays, 1:45–4:45 PM, Towne 337. Meeting numbers exclude spring break. There are 14 meetings: 13 regular content classes and final presentations on April 28.
 
-See [Topics & Readings](topics.html) for content and required readings, [Assignments](assignments.html) for submission expectations, and [Final Project](project.html) for checkpoints. Final-report submission on May 4 is proposed and will be confirmed before publication in Canvas.
+See [Topics & Readings](topics.html) for content and required readings, [Assignments](assignments.html) for submission expectations, and [Final Project](project.html) for checkpoints. The final report is due May 4 at midnight (11:59 PM) ET.
 
-All response and homework deadlines below are at **midnight (11:59 PM) ET**. HW numbers refer to the meeting that generated the work; responses prepare students for the listed meeting. Each listed RR and HW is 10 points.
+All response and homework deadlines below are at **midnight (11:59 PM) ET**. Weekly surveys are due with the homework. HW numbers refer to the meeting that generated the work; responses prepare students for the listed meeting. Each listed RR and HW is 10 points.
 
 | Meeting | Class / attendance | Reading response due | Homework from this meeting due | Homework focus or replacement |
 |---:|---|---|---|---|
@@ -27,4 +27,4 @@ All response and homework deadlines below are at **midnight (11:59 PM) ET**. HW 
 | 11 | Apr 7 | RR11 Apr 6 | HW11 Apr 13 | Failure analysis and controlled remedy |
 | 12 | Apr 14 | RR12 Apr 13 | HW12 Apr 20 | Draft project report and artifact |
 | 13 | Apr 21 | RR13 Apr 20 | Final project preparation replaces standalone HW | Regular content class: organizational design synthesis and architecture selection for new tasks |
-| 14 | Apr 28 | Presentations instead | Final report May 4, proposed | Presentations; subsequent final revision |
+| 14 | Apr 28 | Presentations instead | Final report May 4 | Presentations; subsequent final revision |

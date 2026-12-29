@@ -22,7 +22,7 @@ Use Ed Discussion for course questions, and check Canvas for announcements. Open
 
 ## Weekly Cadence
 
-- **Tuesday, midnight (11:59 PM) ET:** advance reading response and previous meeting's homework. See the [Schedule](schedule.html) for exact dates and project replacements.
+- **Tuesday, midnight (11:59 PM) ET:** advance reading response, previous meeting's homework, and weekly survey. See the [Schedule](schedule.html) for exact dates and project replacements.
 - **Wednesday, 1:45–4:45 PM:** seminar, Towne 337.
 - No class or deadline during spring break. Meeting 13 is a normal content class; meeting 14 is final presentations.
 

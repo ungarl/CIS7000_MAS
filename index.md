@@ -51,7 +51,7 @@ Attendance is recorded in A-plus. Participation reflects preparation, engagement
 
 ## Weekly Cadence and Infrastructure
 
-Reading responses are due Tuesday at **midnight (11:59 PM) ET** before meetings 1–13; the preceding meeting's homework is due at the same time. No class or deadline during spring break. Final project preparation replaces standalone homework after meeting 13.
+Reading responses are due Tuesday at **midnight (11:59 PM) ET** before meetings 1–13; the preceding meeting's homework and weekly survey are due at the same time. No class or deadline during spring break. Final project preparation replaces standalone homework after meeting 13.
 
 This webpage holds the syllabus, schedule, reading links, slides, and assignment specifications; GitHub holds code. Ed Discussion (linked from the Canvas course menu) handles course questions and discussion. Canvas handles submissions, grades, announcements, A-plus attendance, and restricted readings through Course Materials @ Penn Libraries. **Hand in all homework and final-project deliverables on Canvas.** Google Drive is not required. Canvas and code links will be added when available.
 

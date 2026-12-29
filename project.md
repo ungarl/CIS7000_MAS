@@ -13,7 +13,7 @@ Use the CIS6220 checkpoint sequence: team formation, scoping meeting, proposal, 
 
 ## Timeline
 
-All submission times are ET; "midnight" means 11:59 PM on the listed date. The final-report date remains proposed.
+All submission times are ET; "midnight" means 11:59 PM on the listed date.
 
 | Checkpoint | Date | Deliverable |
 |---|---|---|
@@ -23,7 +23,7 @@ All submission times are ET; "midnight" means 11:59 PM on the listed date. The f
 | Midpoint check-in | Mar 24–30; record due Mar 30, midnight | HW09: meeting with the instructor, results so far, main uncertainty, and agreed next steps |
 | Draft report | Apr 20, midnight | HW12: coherent draft and runnable artifact; receive written feedback outside class |
 | Presentations | Apr 28, in class | Slides due 1:45 PM; time slots depend on team count |
-| Final report and artifact | **May 4, midnight — proposed** | Revised report, reproducible code, and response to feedback |
+| Final report and artifact | **May 4, midnight** | Revised report, reproducible code, and response to feedback |
 
 Meeting 13 on April 21 remains a normal content class. Project feedback and team meetings take place outside class. The final report follows presentations so teams can incorporate feedback.
 
