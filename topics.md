@@ -15,7 +15,7 @@ Week 1 is sorted this way. Later weeks' companion readings are not required and 
 
 | Meeting / date |Topic | Required reading units | Companion readings / cases | Activity and research milestone |
 |---|---|---|---|---|
-| 1 / Jan 20 | Heterogeneous agents: why multi-agent at all? | Lattimer et al. 2026 (*Agent Management Science*) | **Optional:** Mollick, *The Organizational AI Gap* and *The Dot and the Swarm*. **Supplemental:** Kim et al. 2025 (*Towards a Science of Scaling Agent Systems*); Luyten et al. 2026 (*What Do Additional Agents Buy?*); Madras et al. 2018; *FrugalGPT*; MAST overview; Anthropic research system | Define the agent inventory and a strong single-agent baseline. Introduce mechanism → operationalization → prediction → competing explanation → discriminating experiment. |
+| 1 / Jan 20 | Heterogeneous agents: why multi-agent at all? | Lattimer et al. 2026 (*Agent Management Science*) | **Optional:** Mollick, *The Organizational AI Gap* and *The Dot and the Swarm*. **Supplemental:** Kim et al. 2025 (*Towards a Science of Scaling Agent Systems*); Luyten et al. 2026 (*What Do Additional Agents Buy?*); Anthropic research system | Define the agent inventory and a strong single-agent baseline. Introduce mechanism → operationalization → prediction → competing explanation → discriminating experiment. |
 | 2 / Jan 27 | Decomposition and the formal design space | Course notes on decomposition and the three graphs; Xu et al. 2025 (model and assumptions excerpt) | MetaGPT, ChatDev, Magentic-One previews | Distinguish task dependencies, communication, and authority. Derive a simple parallelism/coordination break-even condition. Launch the decomposition experiment. |
 | 3 / Feb 3 | Context, information allocation, and task dependence | Liu et al. 2023 (*Lost in the Middle*); Xu et al. 2025 (full reading) | Su & Wu 2026; MemGPT/Letta; RULER; Song & Wei 2026; *HandsOffBench* | Test a context-interference mechanism and a competing explanation. Discuss the decomposition experiment; initial project question. |
 | 4 / Feb 10 | Specialization, ensembling, and experimental identification | X-MAS 2025; Żywot et al. 2026 | Du et al. 2023; *Mixture-of-Agents*; benchmark-methodology notes | Separate model/role specialization from evidence partitioning. Design paired comparisons, budget sweeps, and uncertainty estimates. |
@@ -26,7 +26,7 @@ Week 1 is sorted this way. Later weeks' companion readings are not required and 
 | 8 / Mar 17 | Team design, transactive memory, and knowledge | Wegner 1987; Fagin et al. 1995, *Reasoning About Knowledge* (selected introductory excerpts) | Hackman 1987; Ancona & Caldwell 1992; Ilgen et al. 2005; Qadri et al. 2026; Wu, Zou et al. 2026; A2A | Distinguish knowing who knows from pooled knowledge. Perturb expertise-directory accuracy and measure routing regret. |
 | 9 / Mar 24 | Contingency theory and evidence against MAS | Burns & Stalker 1961 (mechanistic/organic excerpts); *Multi-Agent Teams Hold Experts Back* (2026) | Mintzberg 1980; Li 2026; Lattimer et al. 2026; Cognition cases | Predict architecture × uncertainty interactions, including possible ranking reversals. Freeze the main evaluation protocol before held-out testing. |
 | 10 / Mar 31 | Shared state, execution protocols, and replication clinic | Course notes on shared-state coordination; Hall et al. 2026, *The Political Economy of Multi-Agent Governance* | Magentic-One ledgers; ownership and first-claim conventions | Lab: inject stale reads, duplicate retries, and concurrent writes. Repair the protocol. Peer-run a project baseline and audit cost accounting. |
-| 11 / Apr 7 | Why complex systems fail | Cook 1998; Leveson 2011 (selected STAMP/CAST and Black Hawk case excerpts, ch. 4–5) | Reason 2000; Perrow 1984 ch. 3; Bainbridge 1983; MAST traces | Analyze interacting failures and marginal verifier value under correlated error. Project failure-analysis exercise. |
+| 11 / Apr 7 | Why complex systems fail | Cook 1998; Leveson 2011 (selected STAMP/CAST and Black Hawk case excerpts, ch. 4–5) | Reason 2000; Perrow 1984 ch. 3; Bainbridge 1983; Cemri et al. 2025 (MAST) and its traces | Analyze interacting failures and marginal verifier value under correlated error. Project failure-analysis exercise. |
 | 12 / Apr 14 | Computers vs. humans: transaction costs and the theory of the firm | Coase 1937; course notes comparing ephemeral and persistent agent teams | Revisit A2A, Ilgen et al., and Mollick's span-of-control question | Which costs vanish, persist, or grow? Vary onboarding, task recurrence, and memory value; predict ephemeral/persistent architecture rankings. |
 | 13 / Apr 21 | Organizational design synthesis: choosing architectures for new tasks | Revisit Galbraith, Thompson, Burns & Stalker, and Coase | Earlier course experiments | Predict architecture rankings from task interdependence, uncertainty, information distribution, and coordination costs; design a test on a new task. |
 | 14 / Apr 28 | Final project presentations | — | — | Present the prediction, test, and revision to the theory. Final report follows presentations; see the project timeline. |
@@ -87,10 +87,8 @@ fixed.
 
 **Supplemental** (covered in class)
 - Kim et al. (2025). [Towards a Science of Scaling Agent Systems](https://arxiv.org/abs/2512.08296) (capability × architecture)
-- Madras, Pitassi & Zemel (2018). [Predict Responsibly: Improving Fairness and Accuracy by Learning to Defer](https://arxiv.org/abs/1711.06664)
-- Chen, Zaharia & Zou (2023). [FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance](https://arxiv.org/abs/2305.05176) (cost/quality cascades)
 - Luyten et al. (2026). [What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems](https://arxiv.org/abs/2612.28759) (the case against MAS)
-- Cemri et al. (2025). [Why Do Multi-Agent LLM Systems Fail?](https://arxiv.org/abs/2503.13657) (the MAST failure taxonomy)
+- Anthropic (2025). [How We Built Our Multi-Agent Research System](https://www.anthropic.com/engineering/multi-agent-research-system) (this week's case study)
 
 **Case study: Anthropic's multi-agent research system.**
 [How We Built Our Multi-Agent Research System](https://www.anthropic.com/engineering/multi-agent-research-system).
@@ -375,6 +373,7 @@ failure to the MAST taxonomy from week 1.
 - Perrow (1984). *Normal Accidents*, ch. 3, "Complexity, Coupling, and Catastrophe" (via library)
 - Leveson (2011). [*Engineering a Safer World*](https://doi.org/10.7551/mitpress/8179.001.0001), ch. 4–5 (STAMP, and the Black Hawk friendly-fire case)
 - Bainbridge (1983). [Ironies of Automation](https://doi.org/10.1016/0005-1098(83)90046-8). *Automatica* 19(6)
+- Cemri et al. (2025). [Why Do Multi-Agent LLM Systems Fail?](https://arxiv.org/abs/2503.13657) (the MAST failure taxonomy)
 - Hall et al. (2026). [The Political Economy of Multi-Agent Governance](https://www.anthropic.com/research/multi-agent-governance) (Anthropic)
 
 Hall et al. is the agent-native case: a tragedy of the commons, rule proliferation, duplicate
