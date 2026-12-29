@@ -55,6 +55,6 @@ Reading responses are due Tuesday at **midnight (11:59 PM) ET** before meetings 
 
 This webpage holds the syllabus, schedule, reading links, slides, and assignment specifications; GitHub holds code. Ed Discussion (linked from the Canvas course menu) handles course questions and discussion. Canvas handles submissions, grades, announcements, A-plus attendance, and restricted readings through Course Materials @ Penn Libraries. **Hand in all homework and final-project deliverables on Canvas.** A course Google Drive holds handouts and sign-up sheets; its link is shared with enrolled students. Canvas and code links will be added when available.
 
-Before the first class, read Lattimer et al., [Agent Management Science](https://agent-sciences.org/blog/ams/); Mollick's [The Organizational AI Gap](https://www.oneusefulthing.org/p/the-organizational-ai-gap), [Kim et al. (2025)](https://arxiv.org/abs/2512.08296), and [Tran & Kiela (2026)](https://arxiv.org/abs/2604.02460) are optional. Submit RR01 by January 19 at midnight (11:59 PM) ET.
+Before the first class, read Lattimer et al., [Agent Management Science](https://agent-sciences.org/blog/ams/); Mollick's [The Organizational AI Gap](https://www.oneusefulthing.org/p/the-organizational-ai-gap) is optional. Submit RR01 by January 19 at midnight (11:59 PM) ET.
 
 See [Schedule](schedule.html), [Topics & Readings](topics.html), [Assignments](assignments.html), [Final Project](project.html), and [Resources](resources.html).

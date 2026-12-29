@@ -5,11 +5,17 @@ title: Topics & Readings
 
 ## Required Readings by Meeting
 
-This table defines the required reading units; the detailed sections below provide supplementary context and cases, not additional required reading. Book readings are focused excerpts; exact pages and course notes will be posted before each meeting. Project deadlines are on the [Schedule](schedule.html).
+Readings come in three categories:
+
+- **Required:** read before class; reading responses are based on these.
+- **Optional:** not expected, but might be fun to read.
+- **Supplemental:** covered in class; you are not expected to read them.
+
+Week 1 is sorted this way. Later weeks' companion readings are not required and will be sorted before each meeting. Book readings are focused excerpts; exact pages and course notes will be posted before each meeting. Project deadlines are on the [Schedule](schedule.html).
 
 | Meeting / date |Topic | Required reading units | Companion readings / cases | Activity and research milestone |
 |---|---|---|---|---|
-| 1 / Jan 20 | Heterogeneous agents: why multi-agent at all? | Lattimer et al. 2026 (*Agent Management Science*) | Mollick, *The Organizational AI Gap*; Kim et al. 2025 (*Towards a Science of Scaling Agent Systems*); Tran & Kiela 2026; Madras et al. 2018; *FrugalGPT*; MAST overview; Anthropic research system; Mollick, *The Dot and the Swarm* | Define the agent inventory and a strong single-agent baseline. Introduce mechanism → operationalization → prediction → competing explanation → discriminating experiment. |
+| 1 / Jan 20 | Heterogeneous agents: why multi-agent at all? | Lattimer et al. 2026 (*Agent Management Science*) | **Optional:** Mollick, *The Organizational AI Gap* and *The Dot and the Swarm*. **Supplemental:** Kim et al. 2025 (*Towards a Science of Scaling Agent Systems*); Tran & Kiela 2026; Madras et al. 2018; *FrugalGPT*; MAST overview; Anthropic research system | Define the agent inventory and a strong single-agent baseline. Introduce mechanism → operationalization → prediction → competing explanation → discriminating experiment. |
 | 2 / Jan 27 | Decomposition and the formal design space | Course notes on decomposition and the three graphs; Xu et al. 2025 (model and assumptions excerpt) | MetaGPT, ChatDev, Magentic-One previews | Distinguish task dependencies, communication, and authority. Derive a simple parallelism/coordination break-even condition. Launch the decomposition experiment. |
 | 3 / Feb 3 | Context, information allocation, and task dependence | Liu et al. 2023 (*Lost in the Middle*); Xu et al. 2025 (full reading) | Su & Wu 2026; MemGPT/Letta; RULER; Song & Wei 2026; *HandsOffBench* | Test a context-interference mechanism and a competing explanation. Discuss the decomposition experiment; initial project question. |
 | 4 / Feb 10 | Specialization, ensembling, and experimental identification | X-MAS 2025; Żywot et al. 2026 | Du et al. 2023; *Mixture-of-Agents*; benchmark-methodology notes | Separate model/role specialization from evidence partitioning. Design paired comparisons, budget sweeps, and uncertainty estimates. |
@@ -41,7 +47,7 @@ ideas onto real architecture decisions.
 
 ## Before the First Class
 
-Read Lattimer et al. before class; the other three readings are optional. RR01 is due January 19 at midnight (11:59 PM) ET.
+Read Lattimer et al. before class; Mollick is optional. RR01 is due January 19 at midnight (11:59 PM) ET.
 
 - Lattimer, Chong, Nandi et al. (2026). [Agent Management Science: The New Science of Managing Agents](https://agent-sciences.org/blog/ams/) (about 30 minutes).
   It states the course's premise in one place: management science is a source of testable
@@ -56,10 +62,6 @@ Read Lattimer et al. before class; the other three readings are optional. RR01 i
   AI teammates (week 8), shared skill libraries (week 3), "dark/twilight factories" of agent
   teams (weeks 5–6), and AI as an organizational operating system with an "infinite span of
   control" (meeting 12).
-- **Optional:** Kim et al. (2025). [Towards a Science of Scaling Agent Systems](https://arxiv.org/abs/2512.08296).
-  A controlled comparison of single-agent and multi-agent architectures across models and tasks.
-- **Optional:** Tran & Kiela (2026). [Single-Agent LLMs Outperform Multi-Agent Systems on Multi-Hop Reasoning Under Equal Thinking Token Budgets](https://arxiv.org/abs/2604.02460).
-  What happens to the multi-agent advantage when compute is matched.
 
 ---
 
@@ -77,13 +79,18 @@ because of **more compute**, **having a coordinator**, or **agents that genuinel
 Practitioner claims routinely conflate the three. A fair comparison holds the compute budget
 fixed.
 
-**Readings**
+**Required:** Lattimer et al. (2026), [Agent Management Science](https://agent-sciences.org/blog/ams/)
+
+**Optional**
+- Mollick (2026). [The Organizational AI Gap](https://www.oneusefulthing.org/p/the-organizational-ai-gap)
+- Mollick (2026). [The Dot and the Swarm](https://www.oneusefulthing.org/p/the-dot-and-the-swarm) (models now organize their own agent swarms)
+
+**Supplemental** (covered in class)
 - Kim et al. (2025). [Towards a Science of Scaling Agent Systems](https://arxiv.org/abs/2512.08296) (capability × architecture)
 - Madras, Pitassi & Zemel (2018). [Predict Responsibly: Improving Fairness and Accuracy by Learning to Defer](https://arxiv.org/abs/1711.06664)
 - Chen, Zaharia & Zou (2023). [FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance](https://arxiv.org/abs/2305.05176) (cost/quality cascades)
 - Tran & Kiela (2026). [Single-Agent LLMs Outperform Multi-Agent Systems on Multi-Hop Reasoning Under Equal Thinking Token Budgets](https://arxiv.org/abs/2604.02460)
 - Cemri et al. (2025). [Why Do Multi-Agent LLM Systems Fail?](https://arxiv.org/abs/2503.13657) (the MAST failure taxonomy)
-- Mollick (2026). [The Dot and the Swarm](https://www.oneusefulthing.org/p/the-dot-and-the-swarm) (models now organize their own agent swarms)
 
 **Case study: Anthropic's multi-agent research system.**
 [How We Built Our Multi-Agent Research System](https://www.anthropic.com/engineering/multi-agent-research-system).
