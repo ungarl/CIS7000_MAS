@@ -20,7 +20,7 @@ All submission times are ET; "midnight" means 11:59 PM on the listed date.
 | Team formation | Feb 16, midnight | HW04: team name, members, and 1–2 paragraphs of initial interests |
 | Scoping meeting | Feb 24–Mar 2 | 15-minute meeting with the instructor before writing the proposal; no extra graded hand-in |
 | Proposal | Mar 16, midnight | HW07: one-page proposal |
-| Midpoint check-in | Mar 24–30; record due Mar 30, midnight | HW09: meeting with the instructor, results so far, main uncertainty, and agreed next steps |
+| Midpoint check-in | Mar 29–30, 10 AM–noon; record due Mar 30, midnight | HW09: 15-minute team meeting with the instructor (Zoom or 420C AGH), results so far, main uncertainty, and agreed next steps |
 | Draft report | Apr 20, midnight | HW12: coherent draft and runnable artifact; receive written feedback outside class |
 | Presentations | Apr 28, in class | Slides due 1:45 PM; time slots depend on team count |
 | Final report and artifact | **May 4, midnight** | Revised report, reproducible code, and response to feedback |
