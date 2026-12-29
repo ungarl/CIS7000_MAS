@@ -9,7 +9,7 @@ Class meets Wednesdays, 1:45–4:45 PM, Towne 337. Meeting numbers exclude sprin
 
 See [Topics & Readings](topics.html) for content and required readings, [Assignments](assignments.html) for submission expectations, and [Final Project](project.html) for checkpoints. The final report is due May 4 at midnight (11:59 PM) ET.
 
-All response and homework deadlines below are at **midnight (11:59 PM) ET**. Weekly surveys are due with the homework. HW numbers refer to the meeting that generated the work; responses prepare students for the listed meeting. Each listed RR and HW is 10 points.
+All response and homework deadlines below are at **midnight (11:59 PM) ET**. Weekly surveys are due with the homework; a final survey is due May 4 at midnight. HW numbers refer to the meeting that generated the work; responses prepare students for the listed meeting. Each listed RR and HW is 10 points.
 
 | Meeting | Class / attendance | Reading response due | Homework from this meeting due | Homework focus or replacement |
 |---:|---|---|---|---|

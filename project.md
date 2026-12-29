@@ -24,6 +24,7 @@ All submission times are ET; "midnight" means 11:59 PM on the listed date.
 | Draft report | Apr 20, midnight | HW12: coherent draft and runnable artifact; receive written feedback outside class |
 | Presentations | Apr 28, in class | Slides due 1:45 PM; time slots depend on team count |
 | Final report and artifact | **May 4, midnight** | Revised report, reproducible code, and response to feedback |
+| Final survey | May 4, midnight | Short course survey; counts toward weekly survey participation |
 
 Meeting 13 on April 21 remains a normal content class. Project feedback and team meetings take place outside class. The final report follows presentations so teams can incorporate feedback.
 
