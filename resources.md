@@ -11,10 +11,11 @@ title: Resources
 | GitHub | Code and reproducible artifacts |
 | Canvas | Submissions, grades, and announcements |
 | Ed Discussion | Course questions and discussion; open it from the Canvas course menu |
+| Google Drive | Handouts and sign-up sheets (link shared with enrolled students) |
 | A-plus in Canvas | Attendance tracking |
 | Course Materials @ Penn Libraries in Canvas | Restricted readings and book excerpts |
 
-Google Drive is not required. Use open paper links where available and library reserves for restricted material. Course-specific links will be added when available.
+The course Google Drive holds handouts and sign-up sheets; the link is shared with enrolled students. Hand in all work on Canvas, not Drive. Use open paper links where available and library reserves for restricted material. Course-specific links will be added when available.
 
 ## Getting Help
 

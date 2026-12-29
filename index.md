@@ -53,7 +53,7 @@ Attendance is recorded in A-plus. Participation reflects preparation, engagement
 
 Reading responses are due Tuesday at **midnight (11:59 PM) ET** before meetings 1–13; the preceding meeting's homework and weekly survey are due at the same time. No class or deadline during spring break. Final project preparation replaces standalone homework after meeting 13.
 
-This webpage holds the syllabus, schedule, reading links, slides, and assignment specifications; GitHub holds code. Ed Discussion (linked from the Canvas course menu) handles course questions and discussion. Canvas handles submissions, grades, announcements, A-plus attendance, and restricted readings through Course Materials @ Penn Libraries. **Hand in all homework and final-project deliverables on Canvas.** Google Drive is not required. Canvas and code links will be added when available.
+This webpage holds the syllabus, schedule, reading links, slides, and assignment specifications; GitHub holds code. Ed Discussion (linked from the Canvas course menu) handles course questions and discussion. Canvas handles submissions, grades, announcements, A-plus attendance, and restricted readings through Course Materials @ Penn Libraries. **Hand in all homework and final-project deliverables on Canvas.** A course Google Drive holds handouts and sign-up sheets; its link is shared with enrolled students. Canvas and code links will be added when available.
 
 Before the first class, read Lattimer et al., [Agent Management Science](https://agent-sciences.org/blog/ams/); Mollick's [The Organizational AI Gap](https://www.oneusefulthing.org/p/the-organizational-ai-gap) is optional. Submit RR01 by January 19 at midnight (11:59 PM) ET.
 
