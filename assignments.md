@@ -5,7 +5,7 @@ title: Assignments
 
 ## Reading Responses — 20%
 
-Thirteen individual responses, RR01–RR13, each worth **10 points**, due Tuesday at **6 PM America/New_York** before the corresponding content meeting. Aim for 300–500 words total across the required readings. Use the instructor's prompts and anchor your response to a specific section, figure, or argument. Include an independently reasoned critique, question, or testable extension; a summary alone is insufficient. Bring one point to class discussion.
+Thirteen individual responses, RR01–RR13, each worth **10 points**, due Tuesday at **midnight (11:59 PM) ET** before the corresponding content meeting. Aim for 300–500 words total across the required readings. Use the instructor's prompts and anchor your response to a specific section, figure, or argument. Include an independently reasoned critique, question, or testable extension; a summary alone is insufficient. Bring one point to class discussion.
 
 ## Weekly Experiments — 30%
 

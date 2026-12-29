@@ -9,7 +9,8 @@ title: Resources
 |---|---|
 | Course webpage | Syllabus, schedule, reading links, slides, assignment specifications |
 | GitHub | Code and reproducible artifacts |
-| Canvas | Submissions, grades, announcements, and course discussions |
+| Canvas | Submissions, grades, and announcements |
+| Ed Discussion | Course questions and discussion; open it from the Canvas course menu |
 | A-plus in Canvas | Attendance tracking |
 | Course Materials @ Penn Libraries in Canvas | Restricted readings and book excerpts |
 
@@ -17,11 +18,11 @@ Google Drive is not required. Use open paper links where available and library r
 
 ## Getting Help
 
-Use Canvas for course questions and announcements; contact the instructor privately for personal or grading matters. Office hours: TBD.
+Use Ed Discussion for course questions, and check Canvas for announcements. Open Ed from the Canvas course menu. Contact the instructor privately for personal or grading matters. Office hours: TBD.
 
 ## Weekly Cadence
 
-- **Tuesday, 6 PM America/New_York:** advance reading response and previous meeting's homework. See the [Schedule](schedule.html) for exact dates and project replacements.
+- **Tuesday, midnight (11:59 PM) ET:** advance reading response and previous meeting's homework. See the [Schedule](schedule.html) for exact dates and project replacements.
 - **Wednesday, 1:45–4:45 PM:** seminar, Towne 337.
 - No class or deadline during spring break. Meeting 13 is a normal content class; meeting 14 is final presentations.
 

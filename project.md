@@ -13,17 +13,17 @@ Use the CIS6220 checkpoint sequence: team formation, scoping meeting, proposal, 
 
 ## Timeline
 
-All submission times are America/New_York. The final-report date remains proposed.
+All submission times are ET; "midnight" means 11:59 PM on the listed date. The final-report date remains proposed.
 
 | Checkpoint | Date | Deliverable |
 |---|---|---|
-| Team formation | Feb 16, 6 PM | HW04: team name, members, and 1–2 paragraphs of initial interests |
-| Scoping meeting | Feb 24–Mar 2 | 15-minute meeting with assigned TA/instructor before writing the proposal; no extra graded hand-in |
-| Proposal | Mar 16, 6 PM | HW07: one-page proposal |
-| Midpoint check-in | Mar 24–30; record due Mar 30, 6 PM | HW09: meeting with TA/instructor, results so far, main uncertainty, and agreed next steps |
-| Draft report | Apr 20, 6 PM | HW12: coherent draft and runnable artifact; receive written feedback outside class |
+| Team formation | Feb 16, midnight | HW04: team name, members, and 1–2 paragraphs of initial interests |
+| Scoping meeting | Feb 24–Mar 2 | 15-minute meeting with the instructor before writing the proposal; no extra graded hand-in |
+| Proposal | Mar 16, midnight | HW07: one-page proposal |
+| Midpoint check-in | Mar 24–30; record due Mar 30, midnight | HW09: meeting with the instructor, results so far, main uncertainty, and agreed next steps |
+| Draft report | Apr 20, midnight | HW12: coherent draft and runnable artifact; receive written feedback outside class |
 | Presentations | Apr 28, in class | Slides due 1:45 PM; time slots depend on team count |
-| Final report and artifact | **May 4, 6 PM — proposed** | Revised report, reproducible code, and response to feedback |
+| Final report and artifact | **May 4, midnight — proposed** | Revised report, reproducible code, and response to feedback |
 
 Meeting 13 on April 21 remains a normal content class. Project feedback and team meetings take place outside class. The final report follows presentations so teams can incorporate feedback.
 

@@ -41,7 +41,7 @@ ideas onto real architecture decisions.
 
 ## Before the First Class
 
-Read Lattimer et al. before class; Mollick is an optional companion. RR01 is due January 19 at 6 PM.
+Read Lattimer et al. before class; Mollick is an optional companion. RR01 is due January 19 at midnight (11:59 PM) ET.
 
 - Lattimer, Chong, Nandi et al. (2026). [Agent Management Science: The New Science of Managing Agents](https://agent-sciences.org/blog/ams/) (about 30 minutes).
   It states the course's premise in one place: management science is a source of testable
@@ -421,7 +421,7 @@ Hall et al.'s finding (meeting 11) that rules beat prices.
 
 ### Week 13: Organizational Design Synthesis
 
-A full content class on choosing architectures for new tasks. Revisit Galbraith, Thompson, Burns & Stalker, and Coase. Predict architecture rankings from interdependence, uncertainty, information distribution, and coordination costs, then design a discriminating experiment. RR13 is due April 20 at 6 PM. Project feedback takes place outside class.
+A full content class on choosing architectures for new tasks. Revisit Galbraith, Thompson, Burns & Stalker, and Coase. Predict architecture rankings from interdependence, uncertainty, information distribution, and coordination costs, then design a discriminating experiment. RR13 is due April 20 at midnight (11:59 PM) ET. Project feedback takes place outside class.
 
 ### Week 14: Final Project Presentations
 

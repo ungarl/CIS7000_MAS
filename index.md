@@ -40,7 +40,8 @@ Fourteen three-hour meetings: 13 content classes and final presentations on Apri
 | Advance reading responses | 20% |
 | Weekly vibe-coded experiments / project checkpoints | 30% |
 | Final project | 40% |
-| Seminar participation and peer critique | 10% |
+| Seminar participation and peer critique | 8% |
+| Weekly survey participation | 2% |
 
 Each assignment receives one holistic score out of **10 points**, without criterion-level point allocations. Project checkpoints replace that week's homework. The final project receives one integrated score, including the presentation and final report. **No midterm or final exam.**
 
@@ -50,10 +51,10 @@ Attendance is recorded in A-plus. Participation reflects preparation, engagement
 
 ## Weekly Cadence and Infrastructure
 
-Reading responses are due Tuesday at **6 PM America/New_York** before meetings 1–13; the preceding meeting's homework is due at the same time. No class or deadline during spring break. Final project preparation replaces standalone homework after meeting 13.
+Reading responses are due Tuesday at **midnight (11:59 PM) ET** before meetings 1–13; the preceding meeting's homework is due at the same time. No class or deadline during spring break. Final project preparation replaces standalone homework after meeting 13.
 
-This webpage holds the syllabus, schedule, reading links, slides, and assignment specifications; GitHub holds code. Canvas handles submissions, grades, announcements, A-plus attendance, and restricted readings through Course Materials @ Penn Libraries. **Hand in all homework and final-project deliverables on Canvas.** Google Drive is not required. Canvas and code links will be added when available.
+This webpage holds the syllabus, schedule, reading links, slides, and assignment specifications; GitHub holds code. Ed Discussion (linked from the Canvas course menu) handles course questions and discussion. Canvas handles submissions, grades, announcements, A-plus attendance, and restricted readings through Course Materials @ Penn Libraries. **Hand in all homework and final-project deliverables on Canvas.** Google Drive is not required. Canvas and code links will be added when available.
 
-Before the first class, read Lattimer et al., [Agent Management Science](https://agent-sciences.org/blog/ams/); Mollick's [The Organizational AI Gap](https://www.oneusefulthing.org/p/the-organizational-ai-gap) is optional. Submit RR01 by January 19 at 6 PM.
+Before the first class, read Lattimer et al., [Agent Management Science](https://agent-sciences.org/blog/ams/); Mollick's [The Organizational AI Gap](https://www.oneusefulthing.org/p/the-organizational-ai-gap) is optional. Submit RR01 by January 19 at midnight (11:59 PM) ET.
 
 See [Schedule](schedule.html), [Topics & Readings](topics.html), [Assignments](assignments.html), [Final Project](project.html), and [Resources](resources.html).
