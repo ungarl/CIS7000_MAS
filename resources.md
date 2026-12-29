@@ -72,6 +72,7 @@ Use Ed Discussion for course questions, and check Canvas for announcements. Open
 - **Kim, Y. et al. (2025).** [Towards a Science of Scaling Agent Systems](https://arxiv.org/abs/2512.08296). arXiv:2512.08296.
 - **Li, X. (2026).** [When Single-Agent with Skills Replace Multi-Agent Systems and When They Fail](https://arxiv.org/abs/2601.04748). arXiv:2601.04748.
 - **Liu, N.F. et al. (2023).** [Lost in the Middle: How Language Models Use Long Contexts](https://arxiv.org/abs/2307.03172). TACL 2024.
+- **Luyten, M.R. et al. (2026).** [What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems](https://arxiv.org/abs/2612.28759). arXiv:2612.28759.
 - **Madras, D., Pitassi, T. & Zemel, R. (2018).** [Predict Responsibly: Improving Fairness and Accuracy by Learning to Defer](https://arxiv.org/abs/1711.06664). NeurIPS 2018.
 - **Packer, C. et al. (2023).** [MemGPT: Towards LLMs as Operating Systems](https://arxiv.org/abs/2310.08560). arXiv:2310.08560.
 - **Song, H. & Wei, S. (2026).** [More Skills, Worse Agents? Skill Shadowing Degrades Performance When Expanding Skill Libraries](https://arxiv.org/abs/2605.24050). arXiv:2605.24050.

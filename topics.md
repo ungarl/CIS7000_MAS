@@ -15,7 +15,7 @@ Week 1 is sorted this way. Later weeks' companion readings are not required and 
 
 | Meeting / date |Topic | Required reading units | Companion readings / cases | Activity and research milestone |
 |---|---|---|---|---|
-| 1 / Jan 20 | Heterogeneous agents: why multi-agent at all? | Lattimer et al. 2026 (*Agent Management Science*) | **Optional:** Mollick, *The Organizational AI Gap* and *The Dot and the Swarm*. **Supplemental:** Kim et al. 2025 (*Towards a Science of Scaling Agent Systems*); Tran & Kiela 2026; Madras et al. 2018; *FrugalGPT*; MAST overview; Anthropic research system | Define the agent inventory and a strong single-agent baseline. Introduce mechanism → operationalization → prediction → competing explanation → discriminating experiment. |
+| 1 / Jan 20 | Heterogeneous agents: why multi-agent at all? | Lattimer et al. 2026 (*Agent Management Science*) | **Optional:** Mollick, *The Organizational AI Gap* and *The Dot and the Swarm*. **Supplemental:** Kim et al. 2025 (*Towards a Science of Scaling Agent Systems*); Luyten et al. 2026 (*What Do Additional Agents Buy?*); Madras et al. 2018; *FrugalGPT*; MAST overview; Anthropic research system | Define the agent inventory and a strong single-agent baseline. Introduce mechanism → operationalization → prediction → competing explanation → discriminating experiment. |
 | 2 / Jan 27 | Decomposition and the formal design space | Course notes on decomposition and the three graphs; Xu et al. 2025 (model and assumptions excerpt) | MetaGPT, ChatDev, Magentic-One previews | Distinguish task dependencies, communication, and authority. Derive a simple parallelism/coordination break-even condition. Launch the decomposition experiment. |
 | 3 / Feb 3 | Context, information allocation, and task dependence | Liu et al. 2023 (*Lost in the Middle*); Xu et al. 2025 (full reading) | Su & Wu 2026; MemGPT/Letta; RULER; Song & Wei 2026; *HandsOffBench* | Test a context-interference mechanism and a competing explanation. Discuss the decomposition experiment; initial project question. |
 | 4 / Feb 10 | Specialization, ensembling, and experimental identification | X-MAS 2025; Żywot et al. 2026 | Du et al. 2023; *Mixture-of-Agents*; benchmark-methodology notes | Separate model/role specialization from evidence partitioning. Design paired comparisons, budget sweeps, and uncertainty estimates. |
@@ -89,7 +89,7 @@ fixed.
 - Kim et al. (2025). [Towards a Science of Scaling Agent Systems](https://arxiv.org/abs/2512.08296) (capability × architecture)
 - Madras, Pitassi & Zemel (2018). [Predict Responsibly: Improving Fairness and Accuracy by Learning to Defer](https://arxiv.org/abs/1711.06664)
 - Chen, Zaharia & Zou (2023). [FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance](https://arxiv.org/abs/2305.05176) (cost/quality cascades)
-- Tran & Kiela (2026). [Single-Agent LLMs Outperform Multi-Agent Systems on Multi-Hop Reasoning Under Equal Thinking Token Budgets](https://arxiv.org/abs/2604.02460)
+- Luyten et al. (2026). [What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems](https://arxiv.org/abs/2612.28759) (the case against MAS)
 - Cemri et al. (2025). [Why Do Multi-Agent LLM Systems Fail?](https://arxiv.org/abs/2503.13657) (the MAST failure taxonomy)
 
 **Case study: Anthropic's multi-agent research system.**
@@ -99,7 +99,7 @@ explicit capability/cost split. The lead agent decomposes a query and spins up p
 tool calls, then synthesizes their results. It reports large gains on breadth-first research
 tasks. Anthropic attributes the gain to parallel context and breadth, not role specialization.
 That makes it a real-world instance of this week's confound, and we will stress-test it against
-Tran & Kiela's compute-matched framing.
+Luyten et al.'s comparison of optimized single- and multi-agent systems.
 
 **Key concepts:** agent heterogeneity (capability, bandwidth, cost, speed, reliability);
 routing, deferral, and cascades; compute-matched baselines; compute vs. orchestration vs.
