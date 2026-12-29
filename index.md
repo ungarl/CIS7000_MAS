@@ -9,7 +9,7 @@ title: Home
 
 Instructor: Professor Lyle Ungar
 
-Wednesdays, 1:45–4:45 PM · Towne 337 · Office hours TBD
+Wednesdays, 1:45–4:45 PM · Towne 337 · Office hours: Wednesdays 11 AM–12 PM, 420C AGH
 
 ## Course Overview
 

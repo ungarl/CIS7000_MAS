@@ -18,7 +18,7 @@ Google Drive is not required. Use open paper links where available and library r
 
 ## Getting Help
 
-Use Ed Discussion for course questions, and check Canvas for announcements. Open Ed from the Canvas course menu. Contact the instructor privately for personal or grading matters. Office hours: TBD.
+Use Ed Discussion for course questions, and check Canvas for announcements. Open Ed from the Canvas course menu. Contact the instructor privately for personal or grading matters. Office hours: Wednesdays 11 AM–12 PM, 420C AGH.
 
 ## Weekly Cadence
 
